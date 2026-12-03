@@ -1,6 +1,6 @@
 window.MOJIN_DATA = {
   "meta": {
-    "generatedAt": "2026-12-02T02:54:55.720Z",
+    "generatedAt": "2026-12-03T07:42:27.795Z",
     "source": "Internet Archive · YouTube · Twitch"
   },
   "site": {
@@ -23,7 +23,7 @@ window.MOJIN_DATA = {
     "durationSeconds": 2971802.73,
     "sizeGB": 110.84,
     "sizeBytes": 119018408956,
-    "twitchFollowers": 1876,
+    "twitchFollowers": 1877,
     "youtubeSubs": 95,
     "years": [
       "2023",
@@ -39,8 +39,8 @@ window.MOJIN_DATA = {
     },
     "firstDate": "2023-01-04",
     "latestDate": "2026-11-22",
-    "lastBroadcast": "2026-11-26T23:18:57.11684Z",
-    "lastBroadcastTitle": "🔥 LA CARPA 🎪 Live DJ Set | HARD MUSIC & VISUALS 🎛️🎧 (testeando la neuva carpa renovada )"
+    "lastBroadcast": "2026-12-02T17:48:54.715636Z",
+    "lastBroadcastTitle": "🔥 LA CARPA 🎪 Live DJ Set | HARD MUSIC & VISUALS 🎛️🎧 ( pruebas )"
   },
   "featured": [
     {
@@ -4250,7 +4250,7 @@ window.MOJIN_DATA = {
       "date": "2026-11-22",
       "duration": 14674,
       "minutes": 245,
-      "views": 108,
+      "views": 110,
       "thumb": "assets/img/yt/N-VTa0iD_Jo.webp",
       "url": "https://www.youtube.com/watch?v=N-VTa0iD_Jo"
     },
@@ -4294,7 +4294,7 @@ window.MOJIN_DATA = {
       "date": "2026-10-11",
       "duration": 20834,
       "minutes": 347,
-      "views": 109,
+      "views": 110,
       "thumb": "assets/img/yt/za7Zt_vgP1o.webp",
       "url": "https://www.youtube.com/watch?v=za7Zt_vgP1o"
     },
