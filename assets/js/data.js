@@ -1,6 +1,6 @@
 window.MOJIN_DATA = {
   "meta": {
-    "generatedAt": "2026-12-05T07:58:26.847Z",
+    "generatedAt": "2026-12-05T20:38:59.574Z",
     "source": "Internet Archive · YouTube · Twitch"
   },
   "site": {
@@ -4250,7 +4250,7 @@ window.MOJIN_DATA = {
       "date": "2026-11-22",
       "duration": 14674,
       "minutes": 245,
-      "views": 118,
+      "views": 126,
       "thumb": "assets/img/yt/N-VTa0iD_Jo.webp",
       "url": "https://www.youtube.com/watch?v=N-VTa0iD_Jo"
     },
@@ -4261,7 +4261,7 @@ window.MOJIN_DATA = {
       "date": "2026-11-22",
       "duration": 13779,
       "minutes": 230,
-      "views": 69,
+      "views": 70,
       "thumb": "assets/img/yt/98jlIZP14cE.webp",
       "url": "https://www.youtube.com/watch?v=98jlIZP14cE"
     },
@@ -4272,7 +4272,7 @@ window.MOJIN_DATA = {
       "date": "2026-11-14",
       "duration": 9588,
       "minutes": 160,
-      "views": 72,
+      "views": 73,
       "thumb": "assets/img/yt/kU0G5W7Rs9s.webp",
       "url": "https://www.youtube.com/watch?v=kU0G5W7Rs9s"
     },
@@ -4316,7 +4316,7 @@ window.MOJIN_DATA = {
       "date": "2026-09-24",
       "duration": 7317,
       "minutes": 122,
-      "views": 32,
+      "views": 33,
       "thumb": "assets/img/yt/CPY_jBmnCiU.webp",
       "url": "https://www.youtube.com/watch?v=CPY_jBmnCiU"
     },
