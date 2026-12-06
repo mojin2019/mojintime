@@ -1,6 +1,6 @@
 window.MOJIN_DATA = {
   "meta": {
-    "generatedAt": "2026-12-06T07:44:46.012Z",
+    "generatedAt": "2026-12-06T20:40:21.425Z",
     "source": "Internet Archive · YouTube · Twitch"
   },
   "site": {
@@ -18,11 +18,11 @@ window.MOJIN_DATA = {
     "linktree": "https://mojin2019.github.io/mojintime/"
   },
   "stats": {
-    "sessions": 229,
-    "hours": 825,
-    "durationSeconds": 2971802.73,
-    "sizeGB": 110.84,
-    "sizeBytes": 119018408956,
+    "sessions": 230,
+    "hours": 830,
+    "durationSeconds": 2990058.51,
+    "sizeGB": 111.53,
+    "sizeBytes": 119749320011,
     "twitchFollowers": 1877,
     "youtubeSubs": 95,
     "years": [
@@ -35,16 +35,16 @@ window.MOJIN_DATA = {
       "2023": 13,
       "2024": 47,
       "2025": 59,
-      "2026": 110
+      "2026": 111
     },
     "firstDate": "2023-01-04",
-    "latestDate": "2026-11-22",
+    "latestDate": "2026-12-05",
     "lastBroadcast": "2026-12-06T01:58:30.843086Z",
     "lastBroadcastTitle": "🔥 LA CARPA 🎪 Live DJ Set | HARD MUSIC & VISUALS 🎛️🎧"
   },
   "featured": [
     {
-      "id": "s-161b49063e",
+      "id": "s-28e38d7bc6",
       "tag": "La última",
       "local": "assets/img/covers/cover-latest.png"
     },
@@ -120,6 +120,24 @@ window.MOJIN_DATA = {
   ],
   "sessions": [
     {
+      "id": "s-28e38d7bc6",
+      "file": "Mojin Time - La Carpa  05-12-2026.mp3",
+      "title": "Sesión completa",
+      "date": "2026-12-05",
+      "year": 2026,
+      "dateRaw": "Mojin Time - La Carpa  05-12-2026.mp3",
+      "duration": 18255.78,
+      "durationLabel": "5 h 04 min",
+      "size": 730911055,
+      "part": 0,
+      "special": false,
+      "label": "Sesión completa",
+      "audio": "https://archive.org/download/mojin-time-la-carpa/Mojin%20Time%20-%20La%20Carpa%20%2005-12-2026.mp3",
+      "download": "https://archive.org/download/mojin-time-la-carpa/Mojin%20Time%20-%20La%20Carpa%20%2005-12-2026.mp3?download=1",
+      "cover": "https://archive.org/download/mojin-time-la-carpa/Mojin%20Time%20-%20La%20Carpa%20%2005-12-2026.png",
+      "spectrogram": "https://archive.org/download/mojin-time-la-carpa/Mojin%20Time%20-%20La%20Carpa%20%2005-12-2026_spectrogram.png"
+    },
+    {
       "id": "s-161b49063e",
       "file": "Mojin Time  - 22-11-2026.mp3",
       "title": "Sesión completa",
@@ -170,8 +188,8 @@ window.MOJIN_DATA = {
       "label": "Sesión completa",
       "audio": "https://archive.org/download/mojin-time-la-carpa/Mojin%20Time%20%20-%20La%20Carpa%2015-11-2026.mp3",
       "download": "https://archive.org/download/mojin-time-la-carpa/Mojin%20Time%20%20-%20La%20Carpa%2015-11-2026.mp3?download=1",
-      "cover": null,
-      "spectrogram": null
+      "cover": "https://archive.org/download/mojin-time-la-carpa/Mojin%20Time%20%20-%20La%20Carpa%2015-11-2026.png",
+      "spectrogram": "https://archive.org/download/mojin-time-la-carpa/Mojin%20Time%20%20-%20La%20Carpa%2015-11-2026_spectrogram.png"
     },
     {
       "id": "s-ef4f9d78a9",
@@ -188,8 +206,8 @@ window.MOJIN_DATA = {
       "label": "Sesión completa",
       "audio": "https://archive.org/download/mojin-time-la-carpa/Mojin%20Time%20%20-%2014-11-2026.mp3",
       "download": "https://archive.org/download/mojin-time-la-carpa/Mojin%20Time%20%20-%2014-11-2026.mp3?download=1",
-      "cover": null,
-      "spectrogram": null
+      "cover": "https://archive.org/download/mojin-time-la-carpa/Mojin%20Time%20%20-%2014-11-2026.png",
+      "spectrogram": "https://archive.org/download/mojin-time-la-carpa/Mojin%20Time%20%20-%2014-11-2026_spectrogram.png"
     },
     {
       "id": "s-ad5ddd7d73",
@@ -4250,7 +4268,7 @@ window.MOJIN_DATA = {
       "date": "2026-12-06",
       "duration": 0,
       "minutes": 0,
-      "views": 0,
+      "views": 12,
       "thumb": "assets/img/yt/iHj0N7tQ4gE.webp",
       "url": "https://www.youtube.com/watch?v=iHj0N7tQ4gE"
     },
@@ -4261,7 +4279,7 @@ window.MOJIN_DATA = {
       "date": "2026-11-22",
       "duration": 14674,
       "minutes": 245,
-      "views": 127,
+      "views": 128,
       "thumb": "assets/img/yt/N-VTa0iD_Jo.webp",
       "url": "https://www.youtube.com/watch?v=N-VTa0iD_Jo"
     },
