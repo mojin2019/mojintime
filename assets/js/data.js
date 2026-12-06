@@ -1,6 +1,6 @@
 window.MOJIN_DATA = {
   "meta": {
-    "generatedAt": "2026-12-05T20:38:59.574Z",
+    "generatedAt": "2026-12-06T07:44:46.012Z",
     "source": "Internet Archive · YouTube · Twitch"
   },
   "site": {
@@ -23,7 +23,7 @@ window.MOJIN_DATA = {
     "durationSeconds": 2971802.73,
     "sizeGB": 110.84,
     "sizeBytes": 119018408956,
-    "twitchFollowers": 1876,
+    "twitchFollowers": 1877,
     "youtubeSubs": 95,
     "years": [
       "2023",
@@ -39,8 +39,8 @@ window.MOJIN_DATA = {
     },
     "firstDate": "2023-01-04",
     "latestDate": "2026-11-22",
-    "lastBroadcast": "2026-12-02T17:48:54.715636Z",
-    "lastBroadcastTitle": "🔥 LA CARPA 🎪 Live DJ Set | HARD MUSIC & VISUALS 🎛️🎧 ( pruebas )"
+    "lastBroadcast": "2026-12-06T01:58:30.843086Z",
+    "lastBroadcastTitle": "🔥 LA CARPA 🎪 Live DJ Set | HARD MUSIC & VISUALS 🎛️🎧"
   },
   "featured": [
     {
@@ -4244,13 +4244,24 @@ window.MOJIN_DATA = {
   ],
   "videos": [
     {
+      "id": "iHj0N7tQ4gE",
+      "title": "Mojin Time   La Carpa  05 12 2026",
+      "published": "2026-12-06T05:39:24+00:00",
+      "date": "2026-12-06",
+      "duration": 0,
+      "minutes": 0,
+      "views": 0,
+      "thumb": "assets/img/yt/iHj0N7tQ4gE.webp",
+      "url": "https://www.youtube.com/watch?v=iHj0N7tQ4gE"
+    },
+    {
       "id": "N-VTa0iD_Jo",
       "title": "Mojin Time   22 11 2026",
       "published": "2026-11-22T20:38:09+00:00",
       "date": "2026-11-22",
       "duration": 14674,
       "minutes": 245,
-      "views": 126,
+      "views": 127,
       "thumb": "assets/img/yt/N-VTa0iD_Jo.webp",
       "url": "https://www.youtube.com/watch?v=N-VTa0iD_Jo"
     },
@@ -4272,7 +4283,7 @@ window.MOJIN_DATA = {
       "date": "2026-11-14",
       "duration": 9588,
       "minutes": 160,
-      "views": 73,
+      "views": 76,
       "thumb": "assets/img/yt/kU0G5W7Rs9s.webp",
       "url": "https://www.youtube.com/watch?v=kU0G5W7Rs9s"
     },
@@ -4338,7 +4349,7 @@ window.MOJIN_DATA = {
       "date": "2026-09-21",
       "duration": 12891,
       "minutes": 215,
-      "views": 37,
+      "views": 38,
       "thumb": "assets/img/yt/8DWcYmp0CxQ.webp",
       "url": "https://www.youtube.com/watch?v=8DWcYmp0CxQ"
     },
@@ -4349,7 +4360,7 @@ window.MOJIN_DATA = {
       "date": "2026-09-20",
       "duration": 8981,
       "minutes": 150,
-      "views": 36,
+      "views": 37,
       "thumb": "assets/img/yt/mLYPLcf_94g.webp",
       "url": "https://www.youtube.com/watch?v=mLYPLcf_94g"
     },
@@ -4360,7 +4371,7 @@ window.MOJIN_DATA = {
       "date": "2026-09-19",
       "duration": 17742,
       "minutes": 296,
-      "views": 55,
+      "views": 56,
       "thumb": "assets/img/yt/62inNcjiVmA.webp",
       "url": "https://www.youtube.com/watch?v=62inNcjiVmA"
     },
@@ -4393,20 +4404,9 @@ window.MOJIN_DATA = {
       "date": "2026-09-15",
       "duration": 15705,
       "minutes": 262,
-      "views": 140,
+      "views": 142,
       "thumb": "assets/img/yt/Vzor7qFfl30.webp",
       "url": "https://www.youtube.com/watch?v=Vzor7qFfl30"
-    },
-    {
-      "id": "LtlWFDapisc",
-      "title": "MojinTime   2026 09 13",
-      "published": "2026-09-14T13:06:42+00:00",
-      "date": "2026-09-14",
-      "duration": 7610,
-      "minutes": 127,
-      "views": 27,
-      "thumb": "assets/img/yt/LtlWFDapisc.webp",
-      "url": "https://www.youtube.com/watch?v=LtlWFDapisc"
     }
   ],
   "quote": "Aquí la música se siente, no solo se escucha."
