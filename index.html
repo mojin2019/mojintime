@@ -101,6 +101,10 @@
 <div class="ambient" aria-hidden="true">
   <span class="ambient-orb ambient-orb-a"></span>
   <span class="ambient-orb ambient-orb-b"></span>
+  <span class="ambient-orb ambient-orb-c"></span>
+  <span class="ambient-laser ambient-laser-a"></span>
+  <span class="ambient-laser ambient-laser-b"></span>
+  <span class="ambient-laser ambient-laser-c"></span>
   <span class="ambient-grid"></span>
   <span class="ambient-noise"></span>
 </div>
@@ -175,13 +179,36 @@
     <div class="hero-glow" aria-hidden="true"></div>
     <div class="hero-floor" aria-hidden="true"></div>
     <div class="hero-beam" aria-hidden="true"></div>
+    <div class="hero-beam hero-beam-b" aria-hidden="true"></div>
 
     <div class="wrap hero-inner">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-line"></span>MOJIN TIME <span class="slash">/</span> HARD MUSIC &amp; VISUALS</p>
-        <h1 class="hero-title" data-text="MOJIN TIME"><span class="hero-title-solid">MOJIN</span><span class="hero-title-outline">TIME</span></h1>
+        <p class="eyebrow"><span class="eyebrow-pill">STAGE 01 · ON AIR</span><span class="eyebrow-line"></span>MOJIN TIME <span class="slash">/</span> HARD MUSIC &amp; VISUALS</p>
+        <h1 class="hero-title" data-text="MOJIN TIME"><span class="hero-title-solid" data-glitch="MOJIN">MOJIN</span><span class="hero-title-outline" data-glitch="TIME">TIME</span></h1>
         <p class="hero-slogan">La carpa <em>nunca</em> cierra.</p>
         <p class="hero-lead">DJ, streamer y coleccionista de noches largas. Aquí vive el archivo de <strong>La Carpa</strong>: 230 sesiones, 830 horas de música y una carpa que no piensa apagarse.</p>
+
+        <div class="hero-latest-pod">
+          <div class="hlp-status">
+            <span class="pulse-dot"></span>
+            <span>ÚLTIMA SESIÓN EN ARCHIVE.ORG</span>
+          </div>
+          <div class="hlp-body">
+            <div class="hlp-info">
+              <strong id="heroLatestTitle">Mojin Time - La Carpa 05-12-2026</strong>
+              <span id="heroLatestMeta">05 DIC 2026 · 5 h 04 min</span>
+            </div>
+            <div class="hlp-actions">
+              <button class="hlp-play" data-play-latest aria-label="Reproducir última sesión">
+                <svg><use href="#i-play"></use></svg>
+                <span>PLAY SET</span>
+              </button>
+              <button class="hlp-rand" data-play-random aria-label="Reproducir sesión aleatoria" title="Sesión aleatoria">
+                <svg><use href="#i-shuffle"></use></svg>
+              </button>
+            </div>
+          </div>
+        </div>
 
         <div class="hero-cta">
           <button class="btn btn-primary btn-lg" id="heroPlay" data-play-latest>
@@ -194,40 +221,43 @@
           </a>
         </div>
 
-        <p class="hero-note"><span class="pulse-dot"></span> 230 noches listas. Sin registro. Dale al play.</p>
+        <p class="hero-note"><span class="pulse-dot"></span> 230 noches listas · Actualización automática cada 1h · Sin registro.</p>
       </div>
 
       <aside class="hero-poster" id="heroPoster" aria-label="Última sesión de La Carpa">
         <div class="poster-frame">
           <div class="poster-art" id="heroPosterArt"></div>
           <div class="poster-scan"></div>
-          <div class="poster-top"><span>ARCHIVO · 2023—2026</span><span class="mono">MT—001</span></div>
+          <div class="poster-vinyl" aria-hidden="true"></div>
+          <div class="poster-top"><span>ARCHIVO · 2023—2026</span><span class="mono">MT—STAGE</span></div>
           <div class="poster-center">
+            <div class="poster-halo" aria-hidden="true"></div>
             <img class="poster-logo" src="assets/img/logo.webp" alt="Logo de Mojin Time" width="220" height="220">
             <p class="poster-name">LA CARPA</p>
             <p class="poster-by">BY MOJIN TIME</p>
+            <p class="poster-session-title" id="posterTitle">Mojin Time - La Carpa 05-12-2026</p>
           </div>
           <div class="poster-bottom">
             <div>
               <span class="poster-label">ÚLTIMA SESIÓN</span>
-              <strong id="posterDate">22 NOV 2026</strong>
+              <strong id="posterDate">05 DIC 2026</strong>
             </div>
             <button class="poster-play" data-play-latest aria-label="Reproducir la última sesión">
               <svg><use href="#i-play"></use></svg>
             </button>
           </div>
-          <div class="poster-strip"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="poster-strip"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
         </div>
-        <div class="poster-caption"><span>SESIÓN MÁS RECIENTE</span><span id="posterDuration">4 H 04 MIN</span></div>
+        <div class="poster-caption"><span>SESIÓN MÁS RECIENTE</span><span id="posterDuration">5 H 04 MIN</span></div>
       </aside>
     </div>
 
     <div class="wrap hero-bottom">
       <div class="hero-stats" role="list">
-        <div class="hstat" role="listitem"><strong><span class="counter" data-count="230">230</span></strong><span>SESIONES EN EL ARCHIVO</span></div>
-        <div class="hstat" role="listitem"><strong><span class="counter" data-count="830">830</span><i>h</i></strong><span>DE MÚSICA SIN PARAR</span></div>
-        <div class="hstat" role="listitem"><strong><span class="counter" data-count="111.53" data-decimals="1">110,8</span><i>GB</i></strong><span>DE RECUERDOS</span></div>
-        <div class="hstat" role="listitem"><strong><span class="counter" data-count="1877" data-suffix=" K" data-divide="1000" data-decimals="1">1,8</span></strong><span>SEGUIDORES EN TWITCH</span></div>
+        <div class="hstat" role="listitem"><span class="hstat-kicker">SYS.01 // ARCHIVE</span><strong><span class="counter" data-count="230">230</span></strong><span>SESIONES EN EL ARCHIVO</span></div>
+        <div class="hstat" role="listitem"><span class="hstat-kicker">SYS.02 // RUNTIME</span><strong><span class="counter" data-count="830">830</span><i>h</i></strong><span>DE MÚSICA SIN PARAR</span></div>
+        <div class="hstat" role="listitem"><span class="hstat-kicker">SYS.03 // MASTER</span><strong><span class="counter" data-count="111.53" data-decimals="1">111,5</span><i>GB</i></strong><span>DE RECUERDOS</span></div>
+        <div class="hstat" role="listitem"><span class="hstat-kicker">SYS.04 // COMMUNITY</span><strong><span class="counter" data-count="1877" data-suffix=" K" data-divide="1000" data-decimals="1">1,8</span></strong><span>SEGUIDORES EN TWITCH</span></div>
       </div>
       <a class="scroll-hint" href="#archivo" aria-label="Abrir el archivo"><span>ARCHIVO</span><i></i></a>
     </div>
@@ -261,6 +291,7 @@
         <div class="player-deck reveal" id="playerDeck">
           <div class="deck-head">
             <span class="deck-state"><i class="eq"><b></b><b></b><b></b><b></b></i> <span id="playerStatus">LISTO PARA SONAR</span></span>
+            <span class="deck-telemetry">MASTER DECK · STREAM DIRECTO</span>
             <span class="deck-code">LA CARPA / <span id="deckCode">230</span></span>
           </div>
 
@@ -268,34 +299,37 @@
             <div class="deck-art" id="deckArt">
               <div class="deck-art-img" id="deckArtImg"></div>
               <div class="deck-art-tint"></div>
+              <div class="deck-vinyl-ring" aria-hidden="true"></div>
               <span class="deck-art-side">LA CARPA · MOJIN TIME</span>
               <span class="deck-art-year" id="deckYear">2026</span>
               <img class="deck-art-logo" src="assets/img/logo.webp" alt="" width="130" height="130">
-              <span class="deck-art-stamp" id="deckDate">22 NOV 2026</span>
+              <span class="deck-art-stamp" id="deckDate">05 DIC 2026</span>
             </div>
 
             <div class="deck-main">
-              <div class="deck-tags"><span id="deckTag">SESIÓN COMPLETA</span><span id="deckSpecial" hidden>ESPECIAL</span><span class="deck-src">ARCHIVE.ORG</span></div>
-              <h3 class="deck-title" id="deckTitle">Sesión completa</h3>
-              <p class="deck-sub" id="deckSub">Domingo, 22 de noviembre de 2026 · 588 MB</p>
+              <div class="deck-tags"><span id="deckTag">SESIÓN COMPLETA</span><span id="deckSpecial" hidden>ESPECIAL</span><span class="deck-src">ARCHIVE.ORG · MP3</span></div>
+              <h3 class="deck-title" id="deckTitle">Mojin Time - La Carpa 05-12-2026</h3>
+              <p class="deck-sub" id="deckSub">Sábado, 5 de diciembre de 2026 · 731 MB</p>
 
               <div class="seek-wrap">
                 <input class="range seek" type="range" id="seek" min="0" max="1000" value="0" step="1" aria-label="Progreso de la sesión">
-                <div class="seek-times"><span id="timeNow">0:00</span><span id="timeLeft">-4:04:00</span><span id="timeTotal">4:04:00</span></div>
+                <div class="seek-times"><span id="timeNow">0:00</span><span id="timeLeft">-5:04:00</span><span id="timeTotal">5:04:00</span></div>
               </div>
 
               <div class="deck-controls">
                 <div class="controls-main">
-                  <button class="ctrl" id="btnShuffle" aria-label="Aleatorio" aria-pressed="false"><svg><use href="#i-shuffle"></use></svg></button>
-                  <button class="ctrl" id="btnPrev" aria-label="Sesión anterior"><svg><use href="#i-prev"></use></svg></button>
+                  <button class="ctrl" id="btnShuffle" aria-label="Aleatorio" aria-pressed="false" title="Modo aleatorio"><svg><use href="#i-shuffle"></use></svg></button>
+                  <button class="ctrl" id="btnPrev" aria-label="Sesión anterior" title="Sesión anterior"><svg><use href="#i-prev"></use></svg></button>
+                  <button class="ctrl ctrl-skip" id="btnBack30" aria-label="Retroceder 30 segundos" title="-30 segundos">-30s</button>
                   <button class="play-main" id="btnPlay" aria-label="Reproducir"><span class="play-icon"><svg><use href="#i-play"></use></svg></span><span class="pause-icon"><svg><use href="#i-pause"></use></svg></span><span class="play-spinner"></span></button>
-                  <button class="ctrl" id="btnNext" aria-label="Sesión siguiente"><svg><use href="#i-next"></use></svg></button>
-                  <button class="ctrl" id="btnRepeat" aria-label="Repetir" aria-pressed="false"><svg><use href="#i-repeat"></use></svg></button>
+                  <button class="ctrl ctrl-skip" id="btnFwd30" aria-label="Avanzar 30 segundos" title="+30 segundos">+30s</button>
+                  <button class="ctrl" id="btnNext" aria-label="Sesión siguiente" title="Sesión siguiente"><svg><use href="#i-next"></use></svg></button>
+                  <button class="ctrl" id="btnRepeat" aria-label="Repetir" aria-pressed="false" title="Repetir"><svg><use href="#i-repeat"></use></svg></button>
                 </div>
                 <div class="controls-tools">
-                  <button class="ctrl" id="btnFav" aria-label="Favorito" aria-pressed="false"><svg><use href="#i-heart"></use></svg></button>
-                  <a class="ctrl" id="btnDownload" href="https://archive.org/download/mojin-time-la-carpa/Mojin%20Time%20%20-%2022-11-2026.mp3?download=1" target="_blank" rel="noopener" aria-label="Descargar sesión"><svg><use href="#i-download"></use></svg></a>
-                  <a class="ctrl" id="btnArchive" href="https://archive.org/details/mojin-time-la-carpa" target="_blank" rel="noopener" aria-label="Abrir en Internet Archive"><svg><use href="#i-external"></use></svg></a>
+                  <button class="ctrl" id="btnFav" aria-label="Favorito" aria-pressed="false" title="Guardar en favoritas"><svg><use href="#i-heart"></use></svg></button>
+                  <a class="ctrl" id="btnDownload" href="https://archive.org/download/mojin-time-la-carpa/Mojin%20Time%20-%20La%20Carpa%20%2005-12-2026.mp3?download=1" target="_blank" rel="noopener" aria-label="Descargar sesión" title="Descargar MP3"><svg><use href="#i-download"></use></svg></a>
+                  <a class="ctrl" id="btnArchive" href="https://archive.org/details/mojin-time-la-carpa" target="_blank" rel="noopener" aria-label="Abrir en Internet Archive" title="Ver en Archive.org"><svg><use href="#i-external"></use></svg></a>
                 </div>
               </div>
 
@@ -305,7 +339,7 @@
                   <input class="range volume-range" type="range" id="volume" min="0" max="100" value="85" aria-label="Volumen">
                 </div>
                 <button class="speed-btn" id="btnSpeed" aria-label="Velocidad de reproducción">1×</button>
-                <div class="deck-viz"><canvas id="viz" aria-hidden="true"></canvas><span>VISUALIZER</span></div>
+                <div class="deck-viz"><canvas id="viz" aria-hidden="true"></canvas><span>SPECTRUM</span></div>
               </div>
             </div>
           </div>
@@ -586,11 +620,15 @@
   </button>
   <div class="mini-info" id="miniInfo">
     <span class="mini-kicker" id="miniKicker">AHORA SUENA</span>
-    <strong id="miniTitle">Sesión completa</strong>
-    <span id="miniSub">22 NOV 2026 · 4 h 04 min</span>
+    <strong id="miniTitle">Mojin Time - La Carpa 05-12-2026</strong>
+    <span id="miniSub">05 DIC 2026 · 5 h 04 min</span>
     <div class="mini-progress"><span id="miniProgress"></span></div>
   </div>
-  <button class="mini-btn" id="miniPlay" aria-label="Reproducir"><svg class="mini-play-icon"><use href="#i-play"></use></svg><svg class="mini-pause-icon"><use href="#i-pause"></use></svg></button>
+  <div class="mini-controls">
+    <button class="mini-btn mini-btn-sm" id="miniPrev" aria-label="Sesión anterior" title="Anterior"><svg><use href="#i-prev"></use></svg></button>
+    <button class="mini-btn" id="miniPlay" aria-label="Reproducir"><svg class="mini-play-icon"><use href="#i-play"></use></svg><svg class="mini-pause-icon"><use href="#i-pause"></use></svg></button>
+    <button class="mini-btn mini-btn-sm" id="miniNext" aria-label="Sesión siguiente" title="Siguiente"><svg><use href="#i-next"></use></svg></button>
+  </div>
   <button class="mini-btn mini-expand" id="miniExpand" aria-label="Ir al reproductor"><svg><use href="#i-expand"></use></svg></button>
   <button class="mini-close" id="miniClose" aria-label="Cerrar mini reproductor"><svg><use href="#i-close"></use></svg></button>
 </div>

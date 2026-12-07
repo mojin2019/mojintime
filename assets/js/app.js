@@ -135,6 +135,7 @@
     deckTitle: $('#deckTitle'), deckSub: $('#deckSub'), deckTag: $('#deckTag'), deckSpecial: $('#deckSpecial'), deckCode: $('#deckCode'),
     seek: $('#seek'), timeNow: $('#timeNow'), timeLeft: $('#timeLeft'), timeTotal: $('#timeTotal'),
     btnPlay: $('#btnPlay'), btnPrev: $('#btnPrev'), btnNext: $('#btnNext'), btnShuffle: $('#btnShuffle'),
+    btnBack30: $('#btnBack30'), btnFwd30: $('#btnFwd30'),
     btnRepeat: $('#btnRepeat'), btnFav: $('#btnFav'), btnDownload: $('#btnDownload'), btnArchive: $('#btnArchive'),
     volume: $('#volume'), btnMute: $('#btnMute'), btnSpeed: $('#btnSpeed'), viz: $('#viz'),
     playlist: $('#playlist'), plCount: $('#plCount'), plEmpty: $('#plEmpty'), plEmptyText: $('#plEmpty p'),
@@ -148,8 +149,10 @@
     liveLastTitle: $('#liveLastTitle'), liveLastDate: $('#liveLastDate'),
     mini: $('#miniPlayer'), miniArt: $('#miniArt'), miniKicker: $('#miniKicker'), miniTitle: $('#miniTitle'),
     miniSub: $('#miniSub'), miniProgress: $('#miniProgress'), miniPlay: $('#miniPlay'), miniOpen: $('#miniOpen'),
+    miniPrev: $('#miniPrev'), miniNext: $('#miniNext'),
     miniExpand: $('#miniExpand'), miniClose: $('#miniClose'),
     posterArt: $('#heroPosterArt'), posterDate: $('#posterDate'), posterDuration: $('#posterDuration'),
+    posterTitle: $('#posterTitle'), heroLatestTitle: $('#heroLatestTitle'), heroLatestMeta: $('#heroLatestMeta'),
     year: $('#year'), toast: $('#toast'), easter: $('#easterEgg'),
     heroCanvas: $('#heroCanvas'), hero: $('.hero'),
     cursor: $('#cursor'), backTop: $('#backTop')
@@ -201,6 +204,7 @@
 
   function setPlaying(value) {
     state.playing = !!value;
+    document.body.classList.toggle('is-audio-playing', state.playing);
     if (el.playerDeck) {
       el.playerDeck.classList.toggle('is-playing', state.playing);
       el.playerDeck.classList.toggle('is-paused', !state.playing);
@@ -533,9 +537,9 @@
     if (count) count.textContent = state.favorites.size;
   }
 
-  function toggleFavorite() {
-    if (!state.current) return;
-    const id = state.current.id;
+  function toggleFavorite(targetId = null) {
+    const id = targetId || state.current?.id;
+    if (!id) return;
     if (state.favorites.has(id)) {
       state.favorites.delete(id);
       toast('Sesión quitada de favoritas');
@@ -544,11 +548,16 @@
       toast('Sesión guardada en favoritas ♥');
     }
     store.set('mojin:favs', [...state.favorites]);
-    if (el.btnFav) {
+    if (el.btnFav && state.current?.id === id) {
       const fav = state.favorites.has(id);
       el.btnFav.classList.toggle('is-active', fav);
       el.btnFav.setAttribute('aria-pressed', String(fav));
     }
+    $$(`[data-fav-id="${id}"]`, el.playlist).forEach(btn => {
+      const fav = state.favorites.has(id);
+      btn.classList.toggle('is-active', fav);
+      btn.setAttribute('aria-pressed', String(fav));
+    });
     updateFavChip();
     if (state.year === 'fav') renderPlaylist(true);
   }
@@ -616,15 +625,19 @@
       const d = parseDate(s.date);
       const day = pad(d.getDate());
       const month = MONTHS_SHORT[d.getMonth()];
-      const label = s.special ? 'ESPECIAL' : s.part ? `PARTE ${s.part}` : 'SESIÓN';
-      return `<div class="track-row" data-id="${s.id}">
+      const label = s.special ? 'ESPECIAL' : s.part ? `PARTE ${s.part}` : 'SESIÓN COMPLETA';
+      const isFav = state.favorites.has(s.id);
+      return `<div class="track-row${s.special ? ' is-special' : ''}" data-id="${s.id}">
         <button class="track" data-play-id="${s.id}" aria-label="Reproducir ${esc(s.title)}, ${fmtDate(s.date)}">
-          <span class="tr-num"><span class="tr-num-text">${String(i + 1).padStart(3, '0')}</span><span class="tr-eq"><i></i><i></i><i></i></span></span>
+          <span class="tr-num"><span class="tr-num-text">${String(i + 1).padStart(3, '0')}</span><span class="tr-eq"><i></i><i></i><i></i><i></i></span></span>
           <span class="tr-date"><b>${day}</b><small>${month}</small></span>
-          <span class="tr-main"><strong>${esc(s.title)}</strong><em><span class="tr-tag">${label}</span><span>${fmtWeekday(s.date)}</span><span>${s.durationLabel}</span><span>${fmtSize(s.size)}</span></em></span>
+          <span class="tr-main"><strong>${esc(s.title)}</strong><em><span class="tr-tag${s.special ? ' tr-tag-special' : ''}">${label}</span><span>${fmtWeekday(s.date)}</span><span>${s.durationLabel}</span><span>${fmtSize(s.size)}</span></em></span>
           <span class="tr-dur">${shortDur(s.duration)}</span>
         </button>
-        <a class="tr-dl" href="${s.download}" target="_blank" rel="noopener" aria-label="Descargar ${esc(s.title)}"><svg><use href="#i-download"></use></svg></a>
+        <div class="tr-actions">
+          <button class="tr-fav${isFav ? ' is-active' : ''}" data-fav-id="${s.id}" aria-label="Guardar ${esc(s.title)} en favoritas" aria-pressed="${isFav}" title="Favorita"><svg><use href="#i-heart"></use></svg></button>
+          <a class="tr-dl" href="${s.download}" target="_blank" rel="noopener" aria-label="Descargar ${esc(s.title)}" title="Descargar MP3"><svg><use href="#i-download"></use></svg></a>
+        </div>
       </div>`;
     }).join('');
 
@@ -668,17 +681,28 @@
   }
 
   /* ---------------- youtube ---------------- */
+  function formatVideoTitle(v) {
+    const raw = String(v.title || '').trim();
+    const dm = raw.match(/(\d{4}[-_. ]\d{1,2}[-_. ]\d{1,2}|\d{1,2}[-_. ]\d{1,2}[-_. ]\d{4})([\s\S]*)$/);
+    if (dm) {
+      const dateStr = dm[1].trim().replace(/\s+/g, '-');
+      const tail = dm[2].replace(/\s+/g, ' ').trim();
+      return tail ? `Mojin Time - La Carpa ${dateStr} · ${tail}` : `Mojin Time - La Carpa ${dateStr}`;
+    }
+    return `Mojin Time - La Carpa · ${fmtDate(v.date)}`;
+  }
+
   function renderVideos(showAll = false) {
     if (!el.ytGrid) return;
     const visible = showAll ? D.videos : D.videos.slice(0, 9);
     el.ytGrid.innerHTML = visible.map((v, i) => {
-      const title = `Sesión · ${fmtDate(v.date)}`;
+      const title = formatVideoTitle(v);
       return `<button class="yt-card" data-video="${v.id}" aria-label="Ver ${esc(title)} en YouTube">
         <img class="yt-thumb" src="${v.thumb}" alt="" loading="${i === 0 ? 'eager' : 'lazy'}" ${i === 0 ? 'fetchpriority="high"' : ''}>
-        <span class="yt-top"><span class="yt-date">${fmtDate(v.date)}</span></span>
+        <span class="yt-top"><span class="yt-date">${fmtDate(v.date)}</span><span class="yt-badge">FULL SET</span></span>
         <span class="yt-dur">${v.duration ? longDur(v.duration) : 'SESIÓN'}</span>
         <span class="yt-play"><svg><use href="#i-play"></use></svg></span>
-        <span class="yt-info"><span class="yt-title">${esc(title)}</span><span class="yt-meta"><b>${fmtViews(v.views)} visualizaciones</b><span>·</span><span>RESUBIDO</span></span></span>
+        <span class="yt-info"><span class="yt-title">${esc(title)}</span><span class="yt-meta"><b>${fmtViews(v.views)} visualizaciones</b><span>·</span><span>YOUTUBE HD</span></span></span>
       </button>`;
     }).join('');
     const more = $('#ytMore');
@@ -688,11 +712,12 @@
   function openVideo(id) {
     const v = D.videos.find(x => x.id === id);
     if (!v || !el.videoModal) return;
-    if (el.videoModalTitle) el.videoModalTitle.textContent = `Sesión · ${fmtDate(v.date)}`;
-    if (el.videoMeta) el.videoMeta.textContent = `${v.title} · ${fmtViews(v.views)} visualizaciones · ${v.duration ? longDur(v.duration) : 'Directo resubido'}`;
+    const title = formatVideoTitle(v);
+    if (el.videoModalTitle) el.videoModalTitle.textContent = title;
+    if (el.videoMeta) el.videoMeta.textContent = `${fmtDate(v.date)} · ${fmtViews(v.views)} visualizaciones · ${v.duration ? longDur(v.duration) : 'Directo resubido'}`;
     if (el.videoLink) el.videoLink.href = v.url;
     if (el.videoEmbed) {
-      el.videoEmbed.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0&modestbranding=1&playsinline=1&color=white" title="Sesión de Mojin Time del ${fmtDate(v.date)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
+      el.videoEmbed.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0&modestbranding=1&playsinline=1&color=white" title="${esc(title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
     }
     openDialog(el.videoModal);
   }
@@ -793,36 +818,83 @@
         energy = sum / (state.analyserData.length * 255);
         audioEnergy = energy;
       }
-      const cx = w * .52 + mx * 34;
-      const cy = h * .47 + my * 22;
+      const cx = w * .54 + mx * 36;
+      const cy = h * .46 + my * 24;
+      document.documentElement.style.setProperty('--audio-energy', energy.toFixed(3));
 
       ctx.clearRect(0, 0, w, h);
 
-      // slow horizontal audio waves
-      for (let layer = 0; layer < 4; layer++) {
+      // festival stage volumetric laser fan from top rig
+      const rigX = w * .52 + mx * 18;
+      const rigY = -20;
+      const beamCount = 7;
+      for (let b = 0; b < beamCount; b++) {
+        const spread = (b - (beamCount - 1) / 2) / ((beamCount - 1) / 2);
+        const sway = Math.sin(now * .00065 + b * 1.1) * .16;
+        const targetX = rigX + (spread + sway) * w * .72;
+        const targetY = h * 1.05;
+        const beamGrad = ctx.createLinearGradient(rigX, rigY, targetX, targetY);
+        const intensity = (.045 + energy * .14) * (1 - Math.abs(spread) * .35);
+        if (b % 3 === 0) {
+          beamGrad.addColorStop(0, `rgba(0, 242, 255, ${intensity * 1.3})`);
+          beamGrad.addColorStop(.6, `rgba(18, 104, 255, ${intensity * .55})`);
+        } else if (b % 3 === 1) {
+          beamGrad.addColorStop(0, `rgba(122, 44, 255, ${intensity * 1.1})`);
+          beamGrad.addColorStop(.6, `rgba(0, 242, 255, ${intensity * .45})`);
+        } else {
+          beamGrad.addColorStop(0, `rgba(18, 104, 255, ${intensity * 1.2})`);
+          beamGrad.addColorStop(.6, `rgba(122, 44, 255, ${intensity * .4})`);
+        }
+        beamGrad.addColorStop(1, 'rgba(0, 0, 0, 0)');
         ctx.beginPath();
-        const base = h * .68 + layer * 20;
-        for (let x = 0; x <= w; x += 20) {
+        ctx.moveTo(rigX - 2, rigY);
+        ctx.lineTo(targetX - 38 - energy * 45, targetY);
+        ctx.lineTo(targetX + 38 + energy * 45, targetY);
+        ctx.closePath();
+        ctx.fillStyle = beamGrad;
+        ctx.fill();
+      }
+
+      // reactive bass shockwave rings
+      for (let r = 0; r < 3; r++) {
+        const phase = ((now * .00038 + r * .33) % 1);
+        const radius = 60 + phase * Math.min(w, h) * (.48 + energy * .25);
+        ctx.beginPath();
+        ctx.arc(cx, cy, radius, 0, Math.PI * 2);
+        ctx.strokeStyle = r % 2 === 0
+          ? `rgba(0, 242, 255, ${(1 - phase) * (.09 + energy * .22)})`
+          : `rgba(130, 60, 255, ${(1 - phase) * (.08 + energy * .18)})`;
+        ctx.lineWidth = 1 + (1 - phase) * (1.2 + energy * 2.5);
+        ctx.stroke();
+      }
+
+      // slow horizontal audio waves
+      for (let layer = 0; layer < 5; layer++) {
+        ctx.beginPath();
+        const base = h * .66 + layer * 18;
+        for (let x = 0; x <= w; x += 18) {
           const p = x / w;
           const y = base
-            + Math.sin(p * 9 + now * .00045 + layer * 1.2) * (10 + energy * 22)
-            + Math.sin(p * 21 - now * .0007 + layer) * (4 + energy * 10);
+            + Math.sin(p * 9 + now * .00055 + layer * 1.2) * (12 + energy * 32)
+            + Math.sin(p * 21 - now * .00085 + layer) * (5 + energy * 15);
           if (x === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
         }
-        ctx.strokeStyle = `rgba(52,231,255,${.035 + energy * .045 + layer * .008})`;
-        ctx.lineWidth = 1;
+        ctx.strokeStyle = layer % 2 === 0
+          ? `rgba(0, 242, 255, ${.055 + energy * .085 + layer * .01})`
+          : `rgba(122, 44, 255, ${.045 + energy * .075 + layer * .008})`;
+        ctx.lineWidth = 1.2;
         ctx.stroke();
       }
 
       // perspective star tunnel
       for (const s of stars) {
-        const prevZ = Math.min(1.2, s.z + .022);
-        s.z -= (.045 + energy * .2) * (dt / 1000);
+        const prevZ = Math.min(1.2, s.z + .026);
+        s.z -= (.055 + energy * .28) * (dt / 1000);
         if (s.z <= .025) {
           s.x = (Math.random() - .5) * 2.35;
           s.y = (Math.random() - .5) * 2.35;
           s.z = 1;
-          s.size = Math.random() * .8 + .5;
+          s.size = Math.random() * .95 + .55;
           continue;
         }
         const f = 1 / (s.z * 1.05 + .08);
@@ -832,14 +904,14 @@
         const px = cx + s.x * w * .55 * pf;
         const py = cy + s.y * h * .44 * pf;
         if (x < -80 || x > w + 80 || y < -80 || y > h + 80) continue;
-        const alpha = clamp((1 - s.z) * .65, .02, .72);
+        const alpha = clamp((1 - s.z) * .78, .03, .85);
         ctx.beginPath();
         ctx.moveTo(px, py);
         ctx.lineTo(x, y);
         ctx.strokeStyle = s.tint
-          ? `rgba(52,231,255,${alpha})`
-          : `rgba(40,110,255,${alpha * .9})`;
-        ctx.lineWidth = Math.max(.5, (1 - s.z) * s.size);
+          ? `rgba(0, 242, 255, ${alpha})`
+          : `rgba(122, 44, 255, ${alpha * .88})`;
+        ctx.lineWidth = Math.max(.6, (1 - s.z) * s.size * (1 + energy * .8));
         ctx.stroke();
       }
 
@@ -903,9 +975,9 @@
       last = now;
       resizeIfNeeded();
       ctx.clearRect(0, 0, w, h);
-      const bars = 30;
+      const bars = 44;
       const gap = 2;
-      const bw = Math.max(1, (w - gap * (bars - 1)) / bars);
+      const bw = Math.max(1.5, (w - gap * (bars - 1)) / bars);
       const data = state.analyserData;
       let energy = 0;
       if (state.analyser && state.playing) {
@@ -913,28 +985,30 @@
         for (let i = 0; i < data.length; i++) energy += data[i];
         energy /= data.length * 255;
       } else {
-        energy = .07 + Math.max(0, Math.sin(now * .0012)) * .05;
+        energy = .08 + Math.max(0, Math.sin(now * .0014)) * .05;
       }
       audioEnergy = energy;
+      document.documentElement.style.setProperty('--audio-energy', energy.toFixed(3));
       const grad = ctx.createLinearGradient(0, 0, 0, h);
-      grad.addColorStop(0, 'rgba(52,231,255,.95)');
-      grad.addColorStop(1, 'rgba(18,104,255,.35)');
+      grad.addColorStop(0, '#00f2ff');
+      grad.addColorStop(.55, '#1268ff');
+      grad.addColorStop(1, '#7a2cff');
       for (let i = 0; i < bars; i++) {
         let v;
         if (state.analyser && state.playing) {
-          const idx = Math.floor((i / bars) * data.length * .72) + 2;
+          const idx = Math.floor((i / bars) * data.length * .74) + 1;
           v = data[Math.min(data.length - 1, idx)] / 255;
         } else {
-          v = .12 + Math.abs(Math.sin(now * .0011 + i * .62)) * .28 + Math.abs(Math.sin(now * .0023 + i * .17)) * .12;
+          v = .14 + Math.abs(Math.sin(now * .0013 + i * .48)) * .32 + Math.abs(Math.sin(now * .0027 + i * .19)) * .14;
         }
-        const bh = Math.max(2, v * h * .95);
+        const bh = Math.max(3, v * h * .92);
         const x = i * (bw + gap);
         ctx.fillStyle = grad;
-        ctx.globalAlpha = .35 + v * .65;
+        ctx.globalAlpha = .42 + v * .58;
         ctx.fillRect(x, h - bh, bw, bh);
         ctx.globalAlpha = 1;
-        ctx.fillStyle = 'rgba(52,231,255,.55)';
-        ctx.fillRect(x, h - bh - 2, bw, 1);
+        ctx.fillStyle = '#a8fbff';
+        ctx.fillRect(x, Math.max(0, h - bh - 2.5), bw, 1.5);
       }
       raf = requestAnimationFrame(draw);
     }
@@ -1227,12 +1301,19 @@
     }
     if (el.posterDate) el.posterDate.textContent = fmtDate(latest.date);
     if (el.posterDuration) el.posterDuration.textContent = latest.durationLabel.toUpperCase();
+    if (el.posterTitle) el.posterTitle.textContent = latest.title;
+    if (el.heroLatestTitle) el.heroLatestTitle.textContent = latest.title;
+    if (el.heroLatestMeta) el.heroLatestMeta.textContent = `${fmtDate(latest.date)} · ${latest.durationLabel}`;
     if (el.deckCode) el.deckCode.textContent = D.stats.sessions;
     if (el.year) el.year.textContent = String(new Date().getFullYear());
   }
 
   function initDataChrome() {
     $$('[data-play-latest]').forEach(btn => btn.addEventListener('click', playLatest));
+    $$('[data-play-random]').forEach(btn => btn.addEventListener('click', () => {
+      playRandom();
+      if (currentView !== 'archivo') setView('archivo', { push: true });
+    }));
     // rebuild the year chips from data so a new year appears automatically
     if (el.yearChips) {
       const years = Object.keys(D.stats.yearCounts || {}).sort((a, b) => Number(b) - Number(a));
@@ -1248,6 +1329,19 @@
     el.btnPlay?.addEventListener('click', togglePlay);
     el.btnPrev?.addEventListener('click', prevTrack);
     el.btnNext?.addEventListener('click', () => nextTrack(false));
+    el.btnBack30?.addEventListener('click', () => {
+      if (!state.current) return;
+      audio.currentTime = Math.max(0, (audio.currentTime || 0) - 30);
+      updateProgress();
+      toast('−30 segundos');
+    });
+    el.btnFwd30?.addEventListener('click', () => {
+      if (!state.current) return;
+      const dur = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : (state.current.duration || Infinity);
+      audio.currentTime = Math.min(dur, (audio.currentTime || 0) + 30);
+      updateProgress();
+      toast('+30 segundos');
+    });
     el.btnShuffle?.addEventListener('click', () => {
       state.shuffle = !state.shuffle;
       el.btnShuffle.classList.toggle('is-active', state.shuffle);
@@ -1260,7 +1354,7 @@
       updateRepeatUI(true);
       saveState(true);
     });
-    el.btnFav?.addEventListener('click', toggleFavorite);
+    el.btnFav?.addEventListener('click', () => toggleFavorite());
     el.btnRandom?.addEventListener('click', playRandom);
 
     el.seek?.addEventListener('input', () => {
@@ -1286,6 +1380,8 @@
     });
 
     el.miniPlay?.addEventListener('click', togglePlay);
+    el.miniPrev?.addEventListener('click', prevTrack);
+    el.miniNext?.addEventListener('click', () => nextTrack(false));
     el.miniOpen?.addEventListener('click', goToPlayer);
     el.miniExpand?.addEventListener('click', goToPlayer);
     el.miniClose?.addEventListener('click', () => {
@@ -1329,12 +1425,18 @@
     });
 
     el.playlist?.addEventListener('click', e => {
+      const favBtn = e.target.closest('[data-fav-id]');
+      if (favBtn) {
+        e.stopPropagation();
+        toggleFavorite(favBtn.dataset.favId);
+        return;
+      }
       const btn = e.target.closest('[data-play-id]');
       if (!btn) return;
       const s = byId.get(btn.dataset.playId);
       if (s) {
         loadSession(s, { autoplay: true });
-        toast(`Sonando · ${fmtDate(s.date)} · ${s.title}`);
+        toast(`Sonando · ${s.title}`);
       }
     });
 
@@ -1342,7 +1444,7 @@
       const btn = e.target.closest('[data-play-id]');
       if (!btn || el.specialsRail.classList.contains('is-dragging')) return;
       const s = byId.get(btn.dataset.playId);
-      if (s) { loadSession(s, { autoplay: true }); toast(`Sonando · ${fmtDate(s.date)} · ${s.title}`); }
+      if (s) { loadSession(s, { autoplay: true }); toast(`Sonando · ${s.title}`); }
     });
 
     $$('[data-play-latest]').forEach(btn => {

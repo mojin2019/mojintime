@@ -2,8 +2,8 @@ name: Actualizar y publicar
 
 on:
   schedule:
-    # Cada 6 horas (UTC). GitHub puede retrasarlo unos minutos.
-    - cron: "23 */6 * * *"
+    # Cada 1 hora (UTC). GitHub puede retrasarlo unos minutos.
+    - cron: "23 * * * *"
   workflow_dispatch:
   push:
     branches: [main]

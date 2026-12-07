@@ -1,6 +1,6 @@
 # Publicación automática
 
-La web ya no se toca a mano. Un workflow de GitHub Actions hace cada 6 horas esto:
+La web ya no se toca a mano. Un workflow de GitHub Actions hace cada 1 hora esto:
 
 1. Lee **Internet Archive** y detecta sesiones nuevas, duraciones, tamaños y portadas.
 2. Lee el feed de **YouTube** y actualiza los 15 resubidos, vistas, duración y miniaturas.
@@ -79,7 +79,7 @@ workflow por FTP que viene incluido: `.github/workflows/deploy-byethost.yml`.
 
 **No tienes que subir nada a ByetHost a mano.** Subes el proyecto a GitHub una vez
 y GitHub Actions actualiza la web y sube `dist/` a la carpeta pública de ByetHost
-cada 6 horas.
+cada 1 hora.
 
 ### 1. Averigua los datos FTP
 
@@ -130,7 +130,7 @@ El workflow:
 2. Regenera `data.js`, `index.html`, sitemap, etc.
 3. Prepara `dist/`.
 4. Sube **el contenido de `dist/`** a `htdocs/` por FTP.
-5. Repite todo cada 6 horas.
+5. Repite todo cada 1 hora.
 
 Abre tu dominio y comprueba que la portada nueva está ahí. A partir de ese momento
 no vuelves a subir archivos manualmente.

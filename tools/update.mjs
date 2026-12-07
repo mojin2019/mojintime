@@ -152,6 +152,23 @@ function encodeArchiveName(name) {
   return name.split('/').map(encodeURIComponent).join('/');
 }
 
+function formatSessionTitle(name) {
+  const base = String(name || '').replace(/\.mp3$/i, '').trim();
+  const dateMatch = base.match(/(\d{4}[-_.]\d{1,2}[-_.]\d{1,2}|\d{1,2}[-_.]\d{1,2}[-_.]\d{4})([\s\S]*)$/);
+  if (dateMatch) {
+    const rawDate = dateMatch[1].trim();
+    const tail = dateMatch[2].replace(/\s+/g, ' ').trim();
+    return tail
+      ? `Mojin Time - La Carpa ${rawDate} ${tail}`
+      : `Mojin Time - La Carpa ${rawDate}`;
+  }
+  const cleaned = base
+    .replace(/^mojin\s*time\s*[-–—]?\s*(?:la\s*carpa\s*)?/i, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return cleaned ? `Mojin Time - La Carpa ${cleaned}` : 'Mojin Time - La Carpa';
+}
+
 function makeSession(file, byLower) {
   const name = file.name;
   const date = parseArchiveDate(name);
@@ -159,11 +176,7 @@ function makeSession(file, byLower) {
 
   const part = parsePart(name);
   const special = !part && /ESPECIAL/i.test(name);
-  const title = part
-    ? `Parte ${part}`
-    : special
-      ? `Especial ${prettySpecial(name)}`
-      : 'Sesión completa';
+  const title = formatSessionTitle(name);
   const label = part ? `Parte ${part}` : special ? 'Especial' : 'Sesión completa';
 
   const base = name.replace(/\.mp3$/i, '');
@@ -371,7 +384,7 @@ function mergeSessions(data, mp3, byLower) {
       const sameDuration = old.duration && Math.abs(duration - old.duration) < 60;
       sessions.push({
         ...fresh,
-        title: old.title || fresh.title,
+        title: fresh.title,
         label: old.label || fresh.label,
         part: fresh.part || old.part || 0,
         special: typeof old.special === 'boolean' ? old.special : fresh.special,
@@ -440,7 +453,7 @@ function updateFeatured(data, sessions) {
     .filter(session => session.special && session.id !== latest.id && !taken.has(session.id))
     .slice(0, 4)
     .map(session => {
-      const rawTag = String(session.title || 'Especial').replace(/^Especial\s*/i, '') || 'Especial';
+      const rawTag = prettySpecial(session.file || session.title || 'Especial') || 'Especial';
       const tag = rawTag.charAt(0).toUpperCase() + rawTag.slice(1);
       return { id: session.id, tag, local: null, auto: true };
     });
@@ -511,6 +524,30 @@ function buildNumberPairs(oldStats, newStats, oldVideos, newVideos, oldRange, ne
   return pairs;
 }
 
+const MONTHS_SHORT = ['ENE','FEB','MAR','ABR','MAY','JUN','JUL','AGO','SEP','OCT','NOV','DIC'];
+
+function fmtDateShort(iso) {
+  const [y, m, d] = String(iso || '').split('-').map(Number);
+  if (!y || !m || !d) return '';
+  return `${pad(d)} ${MONTHS_SHORT[m - 1]} ${y}`;
+}
+
+function replaceLatestSessionHtml(html, latest) {
+  if (!latest) return html;
+  const dateShort = fmtDateShort(latest.date);
+  const durUpper = String(latest.durationLabel || '').toUpperCase();
+  return html
+    .replace(/(id="posterDate">)[^<]*(<)/, `$1${dateShort}$2`)
+    .replace(/(id="posterDuration">)[^<]*(<)/, `$1${durUpper}$2`)
+    .replace(/(id="posterTitle">)[^<]*(<)/, `$1${latest.title}$2`)
+    .replace(/(id="heroLatestTitle">)[^<]*(<)/, `$1${latest.title}$2`)
+    .replace(/(id="heroLatestMeta">)[^<]*(<)/, `$1${dateShort} · ${latest.durationLabel}$2`)
+    .replace(/(id="deckDate">)[^<]*(<)/, `$1${dateShort}$2`)
+    .replace(/(id="deckTitle">)[^<]*(<)/, `$1${latest.title}$2`)
+    .replace(/(id="miniTitle">)[^<]*(<)/, `$1${latest.title}$2`)
+    .replace(/(id="miniSub">)[^<]*(<)/, `$1${dateShort} · ${latest.durationLabel}$2`);
+}
+
 function replaceYearChips(html, stats) {
   const years = Object.keys(stats.yearCounts || {}).sort((a, b) => Number(b) - Number(a));
   const chips = [
@@ -534,6 +571,7 @@ function updateSiteFiles(data, oldStats, oldVideos, stats, videos) {
   let html = fs.readFileSync(INDEX_PATH, 'utf8');
   html = replacePairs(html, pairs);
   html = replaceYearChips(html, stats);
+  html = replaceLatestSessionHtml(html, data.sessions?.[0]);
   if (siteChanged) html = html.split(oldSiteUrl).join(newSiteUrl);
   fs.writeFileSync(INDEX_PATH, html, 'utf8');
 

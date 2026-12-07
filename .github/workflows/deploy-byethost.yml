@@ -2,8 +2,8 @@ name: Actualizar y publicar en ByetHost
 
 on:
   schedule:
-    # Cada 6 horas, unos minutos después del workflow de GitHub Pages.
-    - cron: "37 */6 * * *"
+    # Cada 1 hora, unos minutos después del workflow de GitHub Pages.
+    - cron: "37 * * * *"
   workflow_dispatch:
   push:
     branches: [main]

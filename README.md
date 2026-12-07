@@ -39,7 +39,7 @@ El reproductor guarda en `localStorage` la última sesión, el minuto, el volume
 
 ## Actualizar el archivo
 
-`assets/js/data.js` se genera a partir del metadata de Internet Archive, el feed de YouTube y Twitch. La publicación es automática: GitHub Actions revisa las novedades cada 6 horas, regenera los datos y publica la web en GitHub Pages.
+`assets/js/data.js` se genera a partir del metadata de Internet Archive, el feed de YouTube y Twitch. La publicación es automática: GitHub Actions revisa las novedades cada 1 hora, regenera los datos y publica la web en GitHub Pages.
 
 - Guía paso a paso: [`AUTOMATICO.md`](AUTOMATICO.md).
 - GitHub Pages: workflow `Actualizar y publicar`.

@@ -4,31 +4,34 @@
    ============================================================ */
 
 :root{
-  --ink:#02050c;
-  --ink-2:#050b17;
-  --ink-3:#081427;
-  --panel:rgba(7,16,32,.72);
-  --panel-solid:#07101f;
-  --white:#eaf8ff;
-  --light:#c8e4f7;
-  --muted:#8aa3bd;
-  --dim:#5c7692;
-  --cyan:#34e7ff;
-  --cyan-soft:rgba(52,231,255,.12);
+  --ink:#010308;
+  --ink-2:#040915;
+  --ink-3:#071226;
+  --panel:rgba(6,14,30,.76);
+  --panel-solid:#060e1e;
+  --white:#f0fbff;
+  --light:#cceaff;
+  --muted:#8ba7c4;
+  --dim:#5d7896;
+  --cyan:#00f2ff;
+  --cyan-soft:rgba(0,242,255,.14);
   --blue:#1268ff;
   --blue-deep:#003c9e;
-  --line:rgba(105,180,255,.14);
-  --line-strong:rgba(52,231,255,.4);
-  --danger:#ff4d8d;
+  --violet:#7a2cff;
+  --magenta:#ff2a85;
+  --line:rgba(100,185,255,.16);
+  --line-strong:rgba(0,242,255,.48);
+  --danger:#ff2a85;
+  --audio-energy:0;
   --font-display:'Anton',Impact,'Arial Narrow',sans-serif;
   --font-body:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
   --font-mono:'JetBrains Mono','SFMono-Regular',Consolas,monospace;
   --ease:cubic-bezier(.22,1,.36,1);
   --ease-soft:cubic-bezier(.65,.05,.36,1);
   --radius:18px;
-  --wrap:min(1420px,calc(100% - 80px));
-  --shadow:0 30px 90px rgba(0,0,0,.55);
-  --glow:0 0 34px rgba(52,231,255,.28);
+  --wrap:min(1440px,calc(100% - 76px));
+  --shadow:0 34px 100px rgba(0,0,0,.68);
+  --glow:0 0 38px rgba(0,242,255,.34);
 }
 
 *,*::before,*::after{box-sizing:border-box}
@@ -1002,4 +1005,429 @@ body.app-shell .toast{bottom:88px}
 @media (max-width:420px){
   body.app-shell .hero-title{font-size:clamp(3.5rem,18vw,4.8rem)}
   body.app-shell .hstat strong{font-size:24px}
+}
+
+/* ============================================================
+   CYBER-RAVE STAGE & MASTER DJ CONSOLE UPGRADE (V2)
+   ============================================================ */
+
+/* --- Stage atmosphere & laser beams --- */
+.ambient-orb-c{
+  width:44vw;height:44vw;left:32%;top:-14vw;
+  background:radial-gradient(circle,rgba(122,44,255,.32),transparent 66%);
+  animation:orbA 18s var(--ease-soft) infinite alternate-reverse;
+}
+.ambient-laser{
+  position:absolute;top:-15%;width:2px;height:130%;
+  transform-origin:top center;pointer-events:none;
+  opacity:.32;filter:blur(.5px);
+  transition:opacity .4s,box-shadow .4s;
+}
+.ambient-laser-a{
+  left:24%;
+  background:linear-gradient(180deg,rgba(0,242,255,.9),rgba(18,104,255,.25) 65%,transparent);
+  box-shadow:0 0 24px rgba(0,242,255,.65);
+  transform:rotate(-22deg);
+  animation:laserSweepA 11s ease-in-out infinite alternate;
+}
+.ambient-laser-b{
+  left:52%;
+  background:linear-gradient(180deg,rgba(122,44,255,.85),rgba(0,242,255,.22) 65%,transparent);
+  box-shadow:0 0 26px rgba(122,44,255,.7);
+  transform:rotate(14deg);
+  animation:laserSweepB 14s ease-in-out infinite alternate;
+}
+.ambient-laser-c{
+  right:18%;
+  background:linear-gradient(180deg,rgba(0,242,255,.85),rgba(122,44,255,.2) 65%,transparent);
+  box-shadow:0 0 24px rgba(0,242,255,.6);
+  transform:rotate(26deg);
+  animation:laserSweepA 13s ease-in-out infinite alternate-reverse;
+}
+body.is-audio-playing .ambient-laser{opacity:.68}
+@keyframes laserSweepA{0%{transform:rotate(-26deg)}100%{transform:rotate(18deg)}}
+@keyframes laserSweepB{0%{transform:rotate(22deg)}100%{transform:rotate(-19deg)}}
+
+.hero-beam-b{
+  right:auto;left:16%;top:-12%;
+  background:linear-gradient(to bottom,transparent,rgba(122,44,255,.45),rgba(0,242,255,.25),transparent);
+  box-shadow:0 0 34px rgba(122,44,255,.5);
+  transform:rotate(-16deg);
+}
+
+/* --- Cyber-HUD Header & Capsule Navigation --- */
+body.app-shell .site-head{
+  background:linear-gradient(180deg,rgba(1,4,11,.94),rgba(3,9,20,.82));
+  border-bottom:1px solid rgba(0,242,255,.22);
+  box-shadow:0 12px 45px rgba(0,0,0,.6),0 1px 0 rgba(0,242,255,.12);
+}
+.brand-mark{
+  border-color:rgba(0,242,255,.45);
+  box-shadow:0 0 26px rgba(0,242,255,.28),inset 0 0 12px rgba(0,242,255,.2);
+}
+body.app-shell .nav{
+  gap:6px;
+  padding:5px;
+  border-radius:999px;
+  background:rgba(3,10,22,.78);
+  border:1px solid rgba(95,185,255,.2);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 10px 30px rgba(0,0,0,.35);
+}
+body.app-shell .nav a{
+  padding:8px 15px;
+  border-radius:999px;
+  font-size:10.5px;
+  letter-spacing:.11em;
+  transition:all .28s var(--ease);
+}
+body.app-shell .nav a::before{display:none}
+body.app-shell .nav a:hover{
+  color:var(--white);
+  background:rgba(0,242,255,.08);
+}
+body.app-shell .nav a.is-active{
+  color:#001219;
+  font-weight:700;
+  background:linear-gradient(135deg,var(--cyan),#66f7ff);
+  box-shadow:0 0 24px rgba(0,242,255,.45);
+}
+.head-badge{
+  padding:6px 12px;
+  border-radius:999px;
+  border:1px solid rgba(0,242,255,.26);
+  background:rgba(0,242,255,.06);
+  color:var(--light);
+  box-shadow:0 0 18px rgba(0,242,255,.12);
+}
+body.is-audio-playing .head-badge{
+  border-color:var(--cyan);
+  background:linear-gradient(90deg,rgba(0,242,255,.18),rgba(122,44,255,.22));
+  color:var(--white);
+  box-shadow:0 0 24px rgba(0,242,255,.32);
+}
+
+/* --- Hero Mainstage Upgrade --- */
+.eyebrow-pill{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:4px 10px;border-radius:999px;
+  background:linear-gradient(90deg,rgba(0,242,255,.18),rgba(122,44,255,.22));
+  border:1px solid rgba(0,242,255,.45);
+  color:var(--cyan);font-weight:600;letter-spacing:.16em;
+  box-shadow:0 0 20px rgba(0,242,255,.22);
+}
+.hero-title-solid{
+  background:linear-gradient(180deg,#ffffff 15%,#b8f6ff 65%,#00f2ff 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+  filter:drop-shadow(0 0 38px rgba(0,242,255,.24));
+}
+.hero-title-outline{
+  -webkit-text-stroke:2px var(--cyan);
+  text-shadow:0 0 42px rgba(0,242,255,.35),0 0 85px rgba(122,44,255,.35);
+}
+
+/* --- Hero Latest Session Spotlight Pod --- */
+.hero-latest-pod{
+  margin:18px 0 24px;
+  max-width:610px;
+  padding:14px 18px;
+  border-radius:16px;
+  border:1px solid rgba(0,242,255,.36);
+  background:linear-gradient(135deg,rgba(6,18,38,.9),rgba(4,10,24,.92));
+  box-shadow:0 20px 55px rgba(0,0,0,.55),0 0 32px rgba(0,242,255,.14),inset 0 1px 0 rgba(255,255,255,.07);
+  position:relative;overflow:hidden;
+}
+.hero-latest-pod::before{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+  background:linear-gradient(180deg,var(--cyan),var(--violet));
+  box-shadow:0 0 16px var(--cyan);
+}
+.hlp-status{
+  display:flex;align-items:center;gap:8px;
+  font-family:var(--font-mono);font-size:8px;letter-spacing:.16em;
+  color:var(--cyan);text-transform:uppercase;margin-bottom:8px;
+}
+.hlp-body{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;
+}
+.hlp-info{min-width:0;flex:1}
+.hlp-info strong{
+  display:block;
+  font-family:var(--font-display);
+  font-size:clamp(19px,2vw,25px);
+  font-weight:400;letter-spacing:.03em;line-height:1.08;
+  color:var(--white);text-transform:uppercase;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.hlp-info span{
+  display:block;margin-top:4px;
+  font-family:var(--font-mono);font-size:9px;letter-spacing:.09em;color:var(--muted);
+}
+.hlp-actions{display:flex;align-items:center;gap:8px;flex:none}
+.hlp-play{
+  display:inline-flex;align-items:center;gap:7px;
+  height:38px;padding:0 15px;border-radius:999px;
+  background:linear-gradient(135deg,var(--cyan),#7af9ff);
+  color:#001219;font-family:var(--font-mono);font-size:9px;font-weight:700;letter-spacing:.12em;
+  box-shadow:0 0 24px rgba(0,242,255,.38);
+  transition:transform .25s var(--ease),box-shadow .25s;
+}
+.hlp-play svg{width:12px;height:12px;fill:currentColor}
+.hlp-play:hover{transform:translateY(-2px) scale(1.03);box-shadow:0 0 34px rgba(0,242,255,.6)}
+.hlp-rand{
+  width:38px;height:38px;border-radius:50%;
+  display:grid;place-items:center;
+  border:1px solid rgba(0,242,255,.32);
+  background:rgba(0,242,255,.07);color:var(--cyan);
+  transition:all .25s;
+}
+.hlp-rand svg{width:14px;height:14px;fill:currentColor}
+.hlp-rand:hover{background:var(--cyan);color:#001219;box-shadow:0 0 20px rgba(0,242,255,.45)}
+
+/* --- Holographic Stage Pass Poster --- */
+.poster-frame{
+  border:1px solid rgba(0,242,255,.42);
+  box-shadow:0 35px 100px rgba(0,25,95,.55),0 0 42px rgba(0,242,255,.18),inset 0 0 0 1px rgba(255,255,255,.06);
+}
+.poster-vinyl{
+  position:absolute;left:50%;top:46%;width:250px;height:250px;
+  transform:translate(-50%,-50%);border-radius:50%;
+  border:1px dashed rgba(0,242,255,.32);
+  background:repeating-radial-gradient(circle,transparent 0 7px,rgba(0,242,255,.045) 7px 8px);
+  box-shadow:0 0 40px rgba(0,242,255,.15),inset 0 0 30px rgba(122,44,255,.2);
+  z-index:2;pointer-events:none;
+  animation:spin 22s linear infinite;
+}
+.poster-halo{
+  position:absolute;width:190px;height:190px;border-radius:50%;
+  background:radial-gradient(circle,rgba(0,242,255,.26),rgba(122,44,255,.14) 55%,transparent 72%);
+  filter:blur(12px);z-index:-1;pointer-events:none;
+}
+.poster-session-title{
+  margin-top:10px;padding:4px 10px;border-radius:6px;
+  background:rgba(1,6,16,.72);border:1px solid rgba(0,242,255,.28);
+  font-family:var(--font-mono);font-size:8px;letter-spacing:.08em;color:var(--white);
+  text-transform:uppercase;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+
+/* --- 4 Illuminated HUD Telemetry Pods (.hero-stats) --- */
+body.app-shell .hero-stats{
+  gap:14px;width:min(940px,84%);
+}
+.hstat{
+  position:relative;
+  border:1px solid rgba(95,185,255,.22);
+  border-radius:14px;
+  padding:14px 16px;
+  background:linear-gradient(155deg,rgba(7,18,38,.82),rgba(2,7,16,.88));
+  box-shadow:0 16px 40px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.05);
+  overflow:hidden;
+  transition:transform .3s var(--ease),border-color .3s,box-shadow .3s;
+}
+.hstat::before{
+  content:"";position:absolute;left:0;right:0;top:0;height:2px;
+  background:linear-gradient(90deg,var(--cyan),var(--blue),var(--violet));
+  opacity:.85;
+}
+.hstat:hover{
+  transform:translateY(-4px);
+  border-color:rgba(0,242,255,.55);
+  box-shadow:0 22px 50px rgba(0,20,70,.55),0 0 26px rgba(0,242,255,.2);
+}
+.hstat-kicker{
+  display:block;
+  font-family:var(--font-mono);font-size:7px !important;letter-spacing:.16em !important;
+  color:var(--cyan) !important;margin:0 0 6px !important;opacity:.85;
+}
+
+/* --- Pro DJ Master Console (#playerDeck) --- */
+.player-deck{
+  border:1px solid rgba(0,242,255,.32);
+  background:linear-gradient(155deg,rgba(8,20,44,.95),rgba(2,6,15,.97));
+  box-shadow:0 35px 100px rgba(0,0,0,.7),0 0 45px rgba(0,110,255,.16),inset 0 1px 0 rgba(255,255,255,.07);
+}
+.player-deck.is-playing{
+  border-color:rgba(0,242,255,.65);
+  box-shadow:0 35px 100px rgba(0,0,0,.75),0 0 55px rgba(0,242,255,.26),inset 0 1px 0 rgba(255,255,255,.1);
+}
+.deck-telemetry{
+  font-family:var(--font-mono);font-size:7.5px;letter-spacing:.14em;
+  color:var(--cyan);padding:3px 8px;border-radius:4px;
+  border:1px solid rgba(0,242,255,.25);background:rgba(0,242,255,.06);
+}
+.deck-art{
+  border:1px solid rgba(0,242,255,.35);
+  box-shadow:0 18px 45px rgba(0,0,0,.55),0 0 28px rgba(0,242,255,.14);
+}
+.deck-vinyl-ring{
+  position:absolute;inset:12px;border-radius:50%;
+  border:1px dashed rgba(0,242,255,.38);
+  background:repeating-radial-gradient(circle,transparent 0 5px,rgba(0,242,255,.04) 5px 6px);
+  z-index:2;pointer-events:none;opacity:.65;
+  animation:spin 16s linear infinite;
+  animation-play-state:paused;
+}
+.player-deck.is-playing .deck-vinyl-ring{
+  animation-play-state:running;
+  opacity:.95;
+  border-color:rgba(0,242,255,.7);
+  box-shadow:0 0 25px rgba(0,242,255,.25);
+}
+body.app-shell .deck-title{
+  font-size:clamp(22px,2.1vw,33px);
+  line-height:1.05;
+  letter-spacing:.02em;
+  background:linear-gradient(90deg,#ffffff,#b8f7ff);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+.ctrl-skip{
+  width:auto;height:32px;padding:0 9px;border-radius:999px;
+  border:1px solid rgba(0,242,255,.24);
+  background:rgba(0,242,255,.05);
+  font-family:var(--font-mono);font-size:8.5px;font-weight:600;letter-spacing:.04em;
+  color:var(--light);
+}
+.ctrl-skip:hover{
+  border-color:var(--cyan);color:var(--cyan);background:rgba(0,242,255,.14);
+}
+.play-main{
+  width:64px;height:64px;
+  background:linear-gradient(135deg,var(--cyan),#75f8ff);
+  box-shadow:0 0 38px rgba(0,242,255,.5),0 0 0 5px rgba(0,242,255,.12);
+}
+.player-deck.is-playing .play-main{
+  box-shadow:0 0 48px rgba(0,242,255,.75),0 0 0 7px rgba(0,242,255,.2);
+}
+.deck-viz{
+  padding:5px 9px;border-radius:8px;
+  border:1px solid rgba(0,242,255,.22);
+  background:rgba(1,5,14,.72);
+  max-width:210px;
+}
+
+/* --- DJ Crate Playlist & Track Cards --- */
+.playlist{
+  border-color:rgba(0,242,255,.24);
+  background:linear-gradient(155deg,rgba(7,17,36,.92),rgba(2,6,15,.95));
+  box-shadow:0 30px 90px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.05);
+}
+.random-btn{
+  padding:6px 12px;border-radius:999px;
+  border:1px solid rgba(0,242,255,.35);
+  background:linear-gradient(90deg,rgba(0,242,255,.12),rgba(122,44,255,.15));
+  box-shadow:0 0 18px rgba(0,242,255,.15);
+  transition:all .25s;
+}
+.random-btn:hover{
+  background:var(--cyan);color:#001219;box-shadow:0 0 26px rgba(0,242,255,.45);
+}
+.pl-list{display:flex;flex-direction:column;gap:6px;margin-top:12px}
+.track-row{
+  border:1px solid rgba(95,180,255,.14);
+  border-radius:11px;
+  background:rgba(4,11,24,.68);
+  padding:2px 6px 2px 2px;
+  transition:transform .22s var(--ease),border-color .22s,background .22s,box-shadow .22s;
+}
+.track-row:first-child{border-top:1px solid rgba(95,180,255,.14)}
+.track-row:hover{
+  transform:translateX(3px);
+  border-color:rgba(0,242,255,.42);
+  background:linear-gradient(90deg,rgba(0,242,255,.1),rgba(18,104,255,.05) 60%,rgba(4,11,24,.8));
+  box-shadow:0 8px 24px rgba(0,0,0,.35);
+}
+.track-row.is-active{
+  border-color:var(--cyan);
+  background:linear-gradient(90deg,rgba(0,242,255,.18),rgba(122,44,255,.12) 65%,rgba(4,11,24,.9));
+  box-shadow:0 0 26px rgba(0,242,255,.2);
+}
+.track-row.is-active::before{
+  left:0;top:6px;bottom:6px;width:3px;border-radius:3px;
+}
+.tr-date{
+  background:rgba(0,242,255,.06);
+  border:1px solid rgba(0,242,255,.2);
+  border-radius:7px;
+  padding:5px 4px;
+}
+.track-row.is-active .tr-date{
+  background:var(--cyan);border-color:var(--cyan);
+}
+.track-row.is-active .tr-date b,
+.track-row.is-active .tr-date small{
+  color:#001219;font-weight:700;
+}
+body.app-shell .tr-main strong{
+  font-size:12.5px;
+  letter-spacing:.01em;
+  color:var(--white);
+}
+.tr-tag-special{
+  color:#fff;
+  background:linear-gradient(90deg,var(--violet),var(--magenta));
+  border-color:rgba(255,42,133,.6);
+}
+.tr-actions{
+  display:flex;align-items:center;gap:2px;flex:none;
+}
+.tr-fav{
+  width:28px;height:28px;display:grid;place-items:center;
+  color:var(--dim);border-radius:50%;
+  opacity:.45;transition:opacity .22s,color .22s,transform .22s;
+}
+.tr-fav svg{width:12px;height:12px;fill:currentColor}
+.track-row:hover .tr-fav,.tr-fav.is-active{opacity:1}
+.tr-fav:hover{color:var(--magenta);transform:scale(1.14)}
+.tr-fav.is-active{color:var(--magenta)}
+.track-row:hover .tr-dl{opacity:1}
+
+/* --- Specials, YouTube & Networks Neon Accents --- */
+.yt-badge{
+  font-family:var(--font-mono);font-size:7px;letter-spacing:.09em;
+  padding:4px 6px;border-radius:3px;
+  background:linear-gradient(90deg,rgba(0,242,255,.22),rgba(122,44,255,.28));
+  border:1px solid rgba(0,242,255,.45);color:var(--cyan);
+}
+.net-twitch:hover{border-color:#9146ff;box-shadow:0 18px 45px rgba(145,70,255,.25)}
+.net-twitch:hover .net-icon{color:#b685ff;border-color:#9146ff;background:rgba(145,70,255,.18)}
+.net-youtube:hover{border-color:#ff1744;box-shadow:0 18px 45px rgba(255,23,68,.22)}
+.net-youtube:hover .net-icon{color:#ff5252;border-color:#ff1744;background:rgba(255,23,68,.16)}
+.net-instagram:hover{border-color:#ff2a85;box-shadow:0 18px 45px rgba(255,42,133,.22)}
+.net-instagram:hover .net-icon{color:#ff6ba8;border-color:#ff2a85;background:rgba(255,42,133,.16)}
+.net-tiktok:hover{border-color:#00f2fe;box-shadow:0 18px 45px rgba(0,242,254,.24)}
+.net-archive:hover{border-color:var(--cyan);box-shadow:0 18px 45px rgba(0,242,255,.26)}
+
+/* --- Floating Soundbar Mini-Player Upgrade --- */
+.mini-player{
+  width:min(460px,calc(100vw - 36px));
+  padding:10px 12px;
+  border:1px solid rgba(0,242,255,.42);
+  border-radius:16px;
+  background:linear-gradient(145deg,rgba(5,14,30,.95),rgba(2,6,15,.97));
+  box-shadow:0 24px 70px rgba(0,0,0,.75),0 0 38px rgba(0,242,255,.22);
+}
+.mini-player.is-playing .mini-art>span{
+  border-radius:50%;
+  animation:spin 14s linear infinite;
+}
+.mini-controls{
+  display:flex;align-items:center;gap:5px;flex:none;
+}
+.mini-btn-sm{
+  width:28px;height:28px;
+}
+.mini-btn-sm svg{width:11px;height:11px}
+
+@media (max-width:980px){
+  .deck-telemetry{display:none}
+  body.app-shell .hero-stats{width:100%}
+}
+@media (max-width:720px){
+  .ctrl-skip{display:none}
+  .hlp-body{flex-direction:column;align-items:stretch}
+  .hlp-actions{justify-content:space-between}
+  .hlp-play{flex:1;justify-content:center}
 }
