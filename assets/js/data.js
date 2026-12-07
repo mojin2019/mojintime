@@ -1,6 +1,6 @@
 window.MOJIN_DATA = {
   "meta": {
-    "generatedAt": "2026-12-06T20:40:21.425Z",
+    "generatedAt": "2026-12-07T01:23:07.393Z",
     "source": "Internet Archive · YouTube · Twitch"
   },
   "site": {
@@ -122,7 +122,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-28e38d7bc6",
       "file": "Mojin Time - La Carpa  05-12-2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 05-12-2026",
       "date": "2026-12-05",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa  05-12-2026.mp3",
@@ -140,7 +140,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-161b49063e",
       "file": "Mojin Time  - 22-11-2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 22-11-2026",
       "date": "2026-11-22",
       "year": 2026,
       "dateRaw": "Mojin Time  - 22-11-2026.mp3",
@@ -158,7 +158,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-d5d70f390c",
       "file": "Mojin Time  - 21-11-2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 21-11-2026",
       "date": "2026-11-21",
       "year": 2026,
       "dateRaw": "Mojin Time  - 21-11-2026.mp3",
@@ -176,7 +176,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-65f0ad32e2",
       "file": "Mojin Time  - La Carpa 15-11-2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 15-11-2026",
       "date": "2026-11-15",
       "year": 2026,
       "dateRaw": "Mojin Time  - La Carpa 15-11-2026.mp3",
@@ -194,7 +194,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-ef4f9d78a9",
       "file": "Mojin Time  - 14-11-2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 14-11-2026",
       "date": "2026-11-14",
       "year": 2026,
       "dateRaw": "Mojin Time  - 14-11-2026.mp3",
@@ -212,7 +212,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-ad5ddd7d73",
       "file": "Mojin Time - La Carpa 11.10.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 11.10.2026",
       "date": "2026-10-11",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 11.10.2026.mp3",
@@ -230,7 +230,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-f1a528854e",
       "file": "Mojin Time - La Carpa 10.10.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 10.10.2026",
       "date": "2026-10-10",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 10.10.2026.mp3",
@@ -248,7 +248,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-4b8dd30119",
       "file": "Mojin Time - La Carpa 25.09.2026 ESPECIAL CUMPLE BEGO.mp3",
-      "title": "Especial cumpleaños Bego",
+      "title": "Mojin Time - La Carpa 25.09.2026 ESPECIAL CUMPLE BEGO",
       "date": "2026-09-25",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 25.09.2026 ESPECIAL CUMPLE BEGO.mp3",
@@ -266,7 +266,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-8f5a1d8cd8",
       "file": "Mojin Time - La Carpa 23.09.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 23.09.2026",
       "date": "2026-09-23",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 23.09.2026.mp3",
@@ -284,7 +284,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-d61d57fc64",
       "file": "Mojin Time - La Carpa 22.09.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 22.09.2026",
       "date": "2026-09-22",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 22.09.2026.mp3",
@@ -302,7 +302,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-407a852f06",
       "file": "Mojin Time - La Carpa 21.09.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 21.09.2026",
       "date": "2026-09-21",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 21.09.2026.mp3",
@@ -320,7 +320,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-863e430ee9",
       "file": "Mojin Time - La Carpa 19.09.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 19.09.2026",
       "date": "2026-09-19",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 19.09.2026.mp3",
@@ -338,7 +338,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-5dadb99084",
       "file": "Mojin Time - La Carpa 18.09.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 18.09.2026",
       "date": "2026-09-18",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 18.09.2026.mp3",
@@ -356,7 +356,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-349b3ef681",
       "file": "Mojin Time - La Carpa 17.09.2026 PART 1.mp3",
-      "title": "Parte 1",
+      "title": "Mojin Time - La Carpa 17.09.2026 PART 1",
       "date": "2026-09-17",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 17.09.2026 PART 1.mp3",
@@ -374,7 +374,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-0d0ccdbe1c",
       "file": "Mojin Time - La Carpa 17.09.2026 PART 2.mp3",
-      "title": "Parte 2",
+      "title": "Mojin Time - La Carpa 17.09.2026 PART 2",
       "date": "2026-09-17",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 17.09.2026 PART 2.mp3",
@@ -392,7 +392,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-e99ed99470",
       "file": "Mojin Time - La Carpa 14.09.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 14.09.2026",
       "date": "2026-09-14",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 14.09.2026.mp3",
@@ -410,7 +410,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-44b48a0d0e",
       "file": "Mojin Time - La Carpa 13.09.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 13.09.2026",
       "date": "2026-09-13",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 13.09.2026.mp3",
@@ -428,7 +428,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-c953585838",
       "file": "Mojin Time - La Carpa 11.09.2026 ESPECIAL CUMPLEAÑOS.mp3",
-      "title": "Especial cumpleaños",
+      "title": "Mojin Time - La Carpa 11.09.2026 ESPECIAL CUMPLEAÑOS",
       "date": "2026-09-11",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 11.09.2026 ESPECIAL CUMPLEAÑOS.mp3",
@@ -446,7 +446,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-2764eeb26b",
       "file": "Mojin Time - La Carpa 08.09.2026 ESPECIAL CUMPLE NOCTIS.mp3",
-      "title": "Especial cumpleaños Noctis",
+      "title": "Mojin Time - La Carpa 08.09.2026 ESPECIAL CUMPLE NOCTIS",
       "date": "2026-09-08",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 08.09.2026 ESPECIAL CUMPLE NOCTIS.mp3",
@@ -464,7 +464,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-f5b2bfb6dd",
       "file": "Mojin Time - La Carpa 05.09.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 05.09.2026",
       "date": "2026-09-05",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 05.09.2026.mp3",
@@ -482,7 +482,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-9a84b832c0",
       "file": "Mojin Time - La Carpa 04.09.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 04.09.2026",
       "date": "2026-09-04",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 04.09.2026.mp3",
@@ -500,7 +500,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-a44b112782",
       "file": "Mojin Time - La Carpa 03.09.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 03.09.2026",
       "date": "2026-09-03",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 03.09.2026.mp3",
@@ -518,7 +518,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-6d47d6a696",
       "file": "Mojin Time - La Carpa 02.09.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 02.09.2026",
       "date": "2026-09-02",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 02.09.2026.mp3",
@@ -536,7 +536,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-7d52ce3fbd",
       "file": "Mojin Time - La Carpa 30.08.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 30.08.2026",
       "date": "2026-08-30",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 30.08.2026.mp3",
@@ -554,7 +554,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-447dd5499f",
       "file": "Mojin Time - La Carpa 29.08.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 29.08.2026",
       "date": "2026-08-29",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 29.08.2026.mp3",
@@ -572,7 +572,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-a030725e89",
       "file": "Mojin Time - La Carpa 28.08.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 28.08.2026",
       "date": "2026-08-28",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 28.08.2026.mp3",
@@ -590,7 +590,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-22259acd0e",
       "file": "Mojin Time - La Carpa 27.08.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 27.08.2026",
       "date": "2026-08-27",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 27.08.2026.mp3",
@@ -608,7 +608,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-15267b2be9",
       "file": "Mojin Time - La Carpa 26.08.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 26.08.2026",
       "date": "2026-08-26",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 26.08.2026.mp3",
@@ -626,7 +626,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-8d1e6411c0",
       "file": "Mojin Time - La Carpa 25.08.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 25.08.2026",
       "date": "2026-08-25",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 25.08.2026.mp3",
@@ -644,7 +644,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-193c96a4c0",
       "file": "Mojin Time - La Carpa 24.08.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 24.08.2026",
       "date": "2026-08-24",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 24.08.2026.mp3",
@@ -662,7 +662,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-a3ab079e29",
       "file": "Mojin Time - La Carpa 22.08.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 22.08.2026",
       "date": "2026-08-22",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 22.08.2026.mp3",
@@ -680,7 +680,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-acc042efc1",
       "file": "Mojin Time - La Carpa 21.08.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 21.08.2026",
       "date": "2026-08-21",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 21.08.2026.mp3",
@@ -698,7 +698,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-3be4273b24",
       "file": "Mojin Time - La Carpa 20.08.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 20.08.2026",
       "date": "2026-08-20",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 20.08.2026.mp3",
@@ -716,7 +716,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-9905464685",
       "file": "Mojin Time - La Carpa 19.08.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 19.08.2026",
       "date": "2026-08-19",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 19.08.2026.mp3",
@@ -734,7 +734,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-10d12f05ce",
       "file": "Mojin Time - La Carpa 18.08.2026 ESPECIAL TRANCE.mp3",
-      "title": "Especial Trance",
+      "title": "Mojin Time - La Carpa 18.08.2026 ESPECIAL TRANCE",
       "date": "2026-08-18",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 18.08.2026 ESPECIAL TRANCE.mp3",
@@ -752,7 +752,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-120dd2dfca",
       "file": "Mojin Time - La Carpa 16.08.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 16.08.2026",
       "date": "2026-08-16",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 16.08.2026.mp3",
@@ -770,7 +770,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-240641a589",
       "file": "Mojin Time - La Carpa 15.08.2026 ESPECIAL 10 HORAS.mp3",
-      "title": "Especial 10 horas",
+      "title": "Mojin Time - La Carpa 15.08.2026 ESPECIAL 10 HORAS",
       "date": "2026-08-15",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 15.08.2026 ESPECIAL 10 HORAS.mp3",
@@ -788,7 +788,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-46755d149b",
       "file": "Mojin Time - La Carpa 15.08.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 15.08.2026",
       "date": "2026-08-15",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 15.08.2026.mp3",
@@ -806,7 +806,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-bf2b4dbd58",
       "file": "Mojin Time - La Carpa 13.08.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 13.08.2026",
       "date": "2026-08-13",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 13.08.2026.mp3",
@@ -824,7 +824,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-5c3ab4e2bf",
       "file": "Mojin Time - La Carpa 12.08.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 12.08.2026",
       "date": "2026-08-12",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 12.08.2026.mp3",
@@ -842,7 +842,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-5f9ca56ccd",
       "file": "Mojin Time - La Carpa 11.08.2026 PART 1.mp3",
-      "title": "Parte 1",
+      "title": "Mojin Time - La Carpa 11.08.2026 PART 1",
       "date": "2026-08-11",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 11.08.2026 PART 1.mp3",
@@ -860,7 +860,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-626fb3924b",
       "file": "Mojin Time - La Carpa 11.08.2026 PART 2.mp3",
-      "title": "Parte 2",
+      "title": "Mojin Time - La Carpa 11.08.2026 PART 2",
       "date": "2026-08-11",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 11.08.2026 PART 2.mp3",
@@ -878,7 +878,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-f0f3302fe9",
       "file": "Mojin Time - La Carpa 10.08.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 10.08.2026",
       "date": "2026-08-10",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 10.08.2026.mp3",
@@ -896,7 +896,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-54654bd5b1",
       "file": "Mojin Time - La Carpa 09.08.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 09.08.2026",
       "date": "2026-08-09",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 09.08.2026.mp3",
@@ -914,7 +914,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-c940ec1f8f",
       "file": "Mojin Time - La Carpa 08.08.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 08.08.2026",
       "date": "2026-08-08",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 08.08.2026.mp3",
@@ -932,7 +932,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-fb047d28c9",
       "file": "Mojin Time - La Carpa 07.08.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 07.08.2026",
       "date": "2026-08-07",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 07.08.2026.mp3",
@@ -950,7 +950,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-e57128c788",
       "file": "Mojin Time - La Carpa 06.08.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 06.08.2026",
       "date": "2026-08-06",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 06.08.2026.mp3",
@@ -968,7 +968,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-a0796178db",
       "file": "Mojin Time - La Carpa 04.08.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 04.08.2026",
       "date": "2026-08-04",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 04.08.2026.mp3",
@@ -986,7 +986,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-a8790d9d44",
       "file": "Mojin Time - La Carpa 02.08.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 02.08.2026",
       "date": "2026-08-02",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 02.08.2026.mp3",
@@ -1004,7 +1004,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-5955dc8175",
       "file": "Mojin Time - La Carpa 31.07.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 31.07.2026",
       "date": "2026-07-31",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 31.07.2026.mp3",
@@ -1022,7 +1022,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-b64048e223",
       "file": "Mojin Time - La Carpa 30.07.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 30.07.2026",
       "date": "2026-07-30",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 30.07.2026.mp3",
@@ -1040,7 +1040,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-33f1f5162b",
       "file": "Mojin Time - La Carpa 29.07.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 29.07.2026",
       "date": "2026-07-29",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 29.07.2026.mp3",
@@ -1058,7 +1058,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-f3a7df22d2",
       "file": "Mojin Time - La Carpa 28.07.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 28.07.2026",
       "date": "2026-07-28",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 28.07.2026.mp3",
@@ -1076,7 +1076,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-8a3e2397b5",
       "file": "Mojin Time - La Carpa 27.07.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 27.07.2026",
       "date": "2026-07-27",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 27.07.2026.mp3",
@@ -1094,7 +1094,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-8d9d8441cd",
       "file": "Mojin Time - La Carpa 23.07.2026 PART 1.mp3",
-      "title": "Parte 1",
+      "title": "Mojin Time - La Carpa 23.07.2026 PART 1",
       "date": "2026-07-23",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 23.07.2026 PART 1.mp3",
@@ -1112,7 +1112,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-4878095eb5",
       "file": "Mojin Time - La Carpa 23.07.2026 PART 2.mp3",
-      "title": "Parte 2",
+      "title": "Mojin Time - La Carpa 23.07.2026 PART 2",
       "date": "2026-07-23",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 23.07.2026 PART 2.mp3",
@@ -1130,7 +1130,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-f0c71b6fae",
       "file": "Mojin Time - La Carpa 22.07.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 22.07.2026",
       "date": "2026-07-22",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 22.07.2026.mp3",
@@ -1148,7 +1148,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-545210df75",
       "file": "Mojin Time - La Carpa 21.07.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 21.07.2026",
       "date": "2026-07-21",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 21.07.2026.mp3",
@@ -1166,7 +1166,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-de4383fabb",
       "file": "Mojin Time - La Carpa 20.07.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 20.07.2026",
       "date": "2026-07-20",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 20.07.2026.mp3",
@@ -1184,7 +1184,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-f7428288a1",
       "file": "Mojin Time - La Carpa 19.07.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 19.07.2026",
       "date": "2026-07-19",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 19.07.2026.mp3",
@@ -1202,7 +1202,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-8411d0f28b",
       "file": "Mojin Time - La Carpa 17.07.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 17.07.2026",
       "date": "2026-07-17",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 17.07.2026.mp3",
@@ -1220,7 +1220,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-95631f2ef6",
       "file": "Mojin Time - La Carpa 16.07.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 16.07.2026",
       "date": "2026-07-16",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 16.07.2026.mp3",
@@ -1238,7 +1238,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-200c3a52ec",
       "file": "Mojin Time - La Carpa 15.07.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 15.07.2026",
       "date": "2026-07-15",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 15.07.2026.mp3",
@@ -1256,7 +1256,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-7ec096642f",
       "file": "Mojin Time - La Carpa 13.07.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 13.07.2026",
       "date": "2026-07-13",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 13.07.2026.mp3",
@@ -1274,7 +1274,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-e51ed78b2b",
       "file": "Mojin Time - La Carpa 11.07.2026 PART 1.mp3",
-      "title": "Parte 1",
+      "title": "Mojin Time - La Carpa 11.07.2026 PART 1",
       "date": "2026-07-11",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 11.07.2026 PART 1.mp3",
@@ -1292,7 +1292,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-59446aa8e0",
       "file": "Mojin Time - La Carpa 11.07.2026 PART 2.mp3",
-      "title": "Parte 2",
+      "title": "Mojin Time - La Carpa 11.07.2026 PART 2",
       "date": "2026-07-11",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 11.07.2026 PART 2.mp3",
@@ -1310,7 +1310,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-95f27b8b0f",
       "file": "Mojin Time - La Carpa 10.07.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 10.07.2026",
       "date": "2026-07-10",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 10.07.2026.mp3",
@@ -1328,7 +1328,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-113838b9e6",
       "file": "Mojin Time - La Carpa 09.07.2026 PART 1.mp3",
-      "title": "Parte 1",
+      "title": "Mojin Time - La Carpa 09.07.2026 PART 1",
       "date": "2026-07-09",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 09.07.2026 PART 1.mp3",
@@ -1346,7 +1346,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-9e57fcf455",
       "file": "Mojin Time - La Carpa 09.07.2026 PART 2.mp3",
-      "title": "Parte 2",
+      "title": "Mojin Time - La Carpa 09.07.2026 PART 2",
       "date": "2026-07-09",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 09.07.2026 PART 2.mp3",
@@ -1364,7 +1364,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-0032fafc69",
       "file": "Mojin Time - La Carpa 07.07.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 07.07.2026",
       "date": "2026-07-07",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 07.07.2026.mp3",
@@ -1382,7 +1382,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-1dd0c09b66",
       "file": "Mojin Time - La Carpa 06.07.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 06.07.2026",
       "date": "2026-07-06",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 06.07.2026.mp3",
@@ -1400,7 +1400,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-6c767f9cf3",
       "file": "Mojin Time - La Carpa 05.07.2026 PART 1.mp3",
-      "title": "Parte 1",
+      "title": "Mojin Time - La Carpa 05.07.2026 PART 1",
       "date": "2026-07-05",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 05.07.2026 PART 1.mp3",
@@ -1418,7 +1418,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-ca8cf78ff5",
       "file": "Mojin Time - La Carpa 05.07.2026 PART 2.mp3",
-      "title": "Parte 2",
+      "title": "Mojin Time - La Carpa 05.07.2026 PART 2",
       "date": "2026-07-05",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 05.07.2026 PART 2.mp3",
@@ -1436,7 +1436,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-1470054fff",
       "file": "Mojin Time - La Carpa 04.07.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 04.07.2026",
       "date": "2026-07-04",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 04.07.2026.mp3",
@@ -1454,7 +1454,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-46cdf94191",
       "file": "Mojin Time - La Carpa 01.07.2026 PART 1.mp3",
-      "title": "Parte 1",
+      "title": "Mojin Time - La Carpa 01.07.2026 PART 1",
       "date": "2026-07-01",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 01.07.2026 PART 1.mp3",
@@ -1472,7 +1472,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-25113a926e",
       "file": "Mojin Time - La Carpa 01.07.2026 PART 2.mp3",
-      "title": "Parte 2",
+      "title": "Mojin Time - La Carpa 01.07.2026 PART 2",
       "date": "2026-07-01",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 01.07.2026 PART 2.mp3",
@@ -1490,7 +1490,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-f14924c897",
       "file": "Mojin Time - La Carpa 30.06.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 30.06.2026",
       "date": "2026-06-30",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 30.06.2026.mp3",
@@ -1508,7 +1508,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-b16be161b2",
       "file": "Mojin Time - La Carpa 29.06.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 29.06.2026",
       "date": "2026-06-29",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 29.06.2026.mp3",
@@ -1526,7 +1526,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-c14e8854dc",
       "file": "Mojin Time - La Carpa 26.06.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 26.06.2026",
       "date": "2026-06-26",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 26.06.2026.mp3",
@@ -1544,7 +1544,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-535e2e8df8",
       "file": "Mojin Time - La Carpa 25.06.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 25.06.2026",
       "date": "2026-06-25",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 25.06.2026.mp3",
@@ -1562,7 +1562,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-0a91213482",
       "file": "Mojin Time - La Carpa 24.06.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 24.06.2026",
       "date": "2026-06-24",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 24.06.2026.mp3",
@@ -1580,7 +1580,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-a916bf2bbd",
       "file": "Mojin Time - La Carpa 23.06.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 23.06.2026",
       "date": "2026-06-23",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 23.06.2026.mp3",
@@ -1598,7 +1598,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-5db37e1c0f",
       "file": "Mojin Time - La Carpa 20.06.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 20.06.2026",
       "date": "2026-06-20",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 20.06.2026.mp3",
@@ -1616,7 +1616,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-5f5e65bfe3",
       "file": "Mojin Time - La Carpa 19.06.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 19.06.2026",
       "date": "2026-06-19",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 19.06.2026.mp3",
@@ -1634,7 +1634,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-7db9fd232b",
       "file": "Mojin Time - La Carpa 17.06.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 17.06.2026",
       "date": "2026-06-17",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 17.06.2026.mp3",
@@ -1652,7 +1652,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-4dd072bf86",
       "file": "Mojin Time - La Carpa 14.06.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 14.06.2026",
       "date": "2026-06-14",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 14.06.2026.mp3",
@@ -1670,7 +1670,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-92f580f520",
       "file": "Mojin Time - La Carpa 11.06.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 11.06.2026",
       "date": "2026-06-11",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 11.06.2026.mp3",
@@ -1688,7 +1688,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-db10fcd6d2",
       "file": "Mojin Time - La Carpa 09.06.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 09.06.2026",
       "date": "2026-06-09",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 09.06.2026.mp3",
@@ -1706,7 +1706,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-5b066d4baf",
       "file": "Mojin Time - La Carpa 08.06.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 08.06.2026",
       "date": "2026-06-08",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 08.06.2026.mp3",
@@ -1724,7 +1724,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-dac2e43ad0",
       "file": "Mojin Time - La Carpa 06.06.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 06.06.2026",
       "date": "2026-06-06",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 06.06.2026.mp3",
@@ -1742,7 +1742,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-d20e97bdf8",
       "file": "Mojin Time - La Carpa 05.06.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 05.06.2026",
       "date": "2026-06-05",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 05.06.2026.mp3",
@@ -1760,7 +1760,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-5fad36f72c",
       "file": "Mojin Time - La Carpa 04.06.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 04.06.2026",
       "date": "2026-06-04",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 04.06.2026.mp3",
@@ -1778,7 +1778,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-ad60abc789",
       "file": "Mojin Time - La Carpa 03.06.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 03.06.2026",
       "date": "2026-06-03",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 03.06.2026.mp3",
@@ -1796,7 +1796,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-83e4e02eff",
       "file": "Mojin Time - La Carpa 31.05.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 31.05.2026",
       "date": "2026-05-31",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 31.05.2026.mp3",
@@ -1814,7 +1814,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-41959478a5",
       "file": "Mojin Time - La Carpa 30.05.2026 PART 1.mp3",
-      "title": "Parte 1",
+      "title": "Mojin Time - La Carpa 30.05.2026 PART 1",
       "date": "2026-05-30",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 30.05.2026 PART 1.mp3",
@@ -1832,7 +1832,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-d3d0b8b909",
       "file": "Mojin Time - La Carpa 30.05.2026 PART 2.mp3",
-      "title": "Parte 2",
+      "title": "Mojin Time - La Carpa 30.05.2026 PART 2",
       "date": "2026-05-30",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 30.05.2026 PART 2.mp3",
@@ -1850,7 +1850,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-b5e8368009",
       "file": "Mojin Time - La Carpa 30.05.2026 PART 3.mp3",
-      "title": "Parte 3",
+      "title": "Mojin Time - La Carpa 30.05.2026 PART 3",
       "date": "2026-05-30",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 30.05.2026 PART 3.mp3",
@@ -1868,7 +1868,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-fa24151ed6",
       "file": "Mojin Time - La Carpa 20.05.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 20.05.2026",
       "date": "2026-05-20",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 20.05.2026.mp3",
@@ -1886,7 +1886,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-6c79ba2030",
       "file": "Mojin Time - La Carpa 19.05.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 19.05.2026",
       "date": "2026-05-19",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 19.05.2026.mp3",
@@ -1904,7 +1904,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-381ae0ae74",
       "file": "Mojin Time - La Carpa 18.05.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 18.05.2026",
       "date": "2026-05-18",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 18.05.2026.mp3",
@@ -1922,7 +1922,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-3ba9bf36d7",
       "file": "Mojin Time - La Carpa 16.05.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 16.05.2026",
       "date": "2026-05-16",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 16.05.2026.mp3",
@@ -1940,7 +1940,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-d4f6ee38f4",
       "file": "Mojin Time - La Carpa 15.03.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 15.03.2026",
       "date": "2026-03-15",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 15.03.2026.mp3",
@@ -1958,7 +1958,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-78e3607856",
       "file": "Mojin Time - La Carpa 14.03.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 14.03.2026",
       "date": "2026-03-14",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 14.03.2026.mp3",
@@ -1976,7 +1976,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-408911c9d3",
       "file": "Mojin Time - La Carpa 08.03.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 08.03.2026",
       "date": "2026-03-08",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 08.03.2026.mp3",
@@ -1994,7 +1994,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-67ab4d1d04",
       "file": "Mojin Time - La Carpa 07.03.2026 PART 1.mp3",
-      "title": "Parte 1",
+      "title": "Mojin Time - La Carpa 07.03.2026 PART 1",
       "date": "2026-03-07",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 07.03.2026 PART 1.mp3",
@@ -2012,7 +2012,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-887e22fa6f",
       "file": "Mojin Time - La Carpa 07.03.2026 PART 2.mp3",
-      "title": "Parte 2",
+      "title": "Mojin Time - La Carpa 07.03.2026 PART 2",
       "date": "2026-03-07",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 07.03.2026 PART 2.mp3",
@@ -2030,7 +2030,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-bbe1f33989",
       "file": "Mojin Time - La Carpa 02.03.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 02.03.2026",
       "date": "2026-03-02",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 02.03.2026.mp3",
@@ -2048,7 +2048,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-d395a15e9d",
       "file": "Mojin Time - La Carpa 25.02.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 25.02.2026",
       "date": "2026-02-25",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 25.02.2026.mp3",
@@ -2066,7 +2066,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-03a40e0f2c",
       "file": "Mojin Time - La Carpa 06.01.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 06.01.2026",
       "date": "2026-01-06",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 06.01.2026.mp3",
@@ -2084,7 +2084,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-7645c584bd",
       "file": "Mojin Time - La Carpa 03.01.2026.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 03.01.2026",
       "date": "2026-01-03",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 03.01.2026.mp3",
@@ -2102,7 +2102,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-d01d54efd3",
       "file": "Mojin Time - La Carpa 01.01.2026 ESPECIAL NOCHEVIEJA.mp3",
-      "title": "Especial Nochevieja",
+      "title": "Mojin Time - La Carpa 01.01.2026 ESPECIAL NOCHEVIEJA",
       "date": "2026-01-01",
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 01.01.2026 ESPECIAL NOCHEVIEJA.mp3",
@@ -2120,7 +2120,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-281dc887de",
       "file": "Mojin Time - La Carpa 30.12.2025 PART 1.mp3",
-      "title": "Parte 1",
+      "title": "Mojin Time - La Carpa 30.12.2025 PART 1",
       "date": "2025-12-30",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 30.12.2025 PART 1.mp3",
@@ -2138,7 +2138,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-09508f36a5",
       "file": "Mojin Time - La Carpa 30.12.2025 PART 2.mp3",
-      "title": "Parte 2",
+      "title": "Mojin Time - La Carpa 30.12.2025 PART 2",
       "date": "2025-12-30",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 30.12.2025 PART 2.mp3",
@@ -2156,7 +2156,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-41f664bb36",
       "file": "Mojin Time - La Carpa 30.12.2025 PART 3.mp3",
-      "title": "Parte 3",
+      "title": "Mojin Time - La Carpa 30.12.2025 PART 3",
       "date": "2025-12-30",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 30.12.2025 PART 3.mp3",
@@ -2174,7 +2174,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-6d00d94c73",
       "file": "Mojin Time - La Carpa 29.12.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 29.12.2025",
       "date": "2025-12-29",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 29.12.2025.mp3",
@@ -2192,7 +2192,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-8f710ed08a",
       "file": "Mojin Time - La Carpa 28.12.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 28.12.2025",
       "date": "2025-12-28",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 28.12.2025.mp3",
@@ -2210,7 +2210,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-be2842b53b",
       "file": "Mojin Time - La Carpa 27.12.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 27.12.2025",
       "date": "2025-12-27",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 27.12.2025.mp3",
@@ -2228,7 +2228,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-c203cdd020",
       "file": "Mojin Time - La Carpa 24.12.2025 ESPECIAL NOCHEBUENA.mp3",
-      "title": "Especial Nochebuena",
+      "title": "Mojin Time - La Carpa 24.12.2025 ESPECIAL NOCHEBUENA",
       "date": "2025-12-24",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 24.12.2025 ESPECIAL NOCHEBUENA.mp3",
@@ -2246,7 +2246,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-559a2ab04e",
       "file": "Mojin Time - La Carpa 20.12.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 20.12.2025",
       "date": "2025-12-20",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 20.12.2025.mp3",
@@ -2264,7 +2264,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-fccb130547",
       "file": "Mojin Time - La Carpa 13.12.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 13.12.2025",
       "date": "2025-12-13",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 13.12.2025.mp3",
@@ -2282,7 +2282,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-27df8aba14",
       "file": "Mojin Time - La Carpa 29.11.2025 PART 1.mp3",
-      "title": "Parte 1",
+      "title": "Mojin Time - La Carpa 29.11.2025 PART 1",
       "date": "2025-11-29",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 29.11.2025 PART 1.mp3",
@@ -2300,7 +2300,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-f1a1da332a",
       "file": "Mojin Time - La Carpa 29.11.2025 PART 2.mp3",
-      "title": "Parte 2",
+      "title": "Mojin Time - La Carpa 29.11.2025 PART 2",
       "date": "2025-11-29",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 29.11.2025 PART 2.mp3",
@@ -2318,7 +2318,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-e559876836",
       "file": "Mojin Time - La Carpa 27.11.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 27.11.2025",
       "date": "2025-11-27",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 27.11.2025.mp3",
@@ -2336,7 +2336,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-fe112f8cad",
       "file": "Mojin Time - La Carpa 26.11.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 26.11.2025",
       "date": "2025-11-26",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 26.11.2025.mp3",
@@ -2354,7 +2354,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-9fd35d956a",
       "file": "Mojin Time - La Carpa 25.11.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 25.11.2025",
       "date": "2025-11-25",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 25.11.2025.mp3",
@@ -2372,7 +2372,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-1ce3352592",
       "file": "Mojin Time - La Carpa 24.11.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 24.11.2025",
       "date": "2025-11-24",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 24.11.2025.mp3",
@@ -2390,7 +2390,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-8a06402328",
       "file": "Mojin Time - La Carpa 23.11.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 23.11.2025",
       "date": "2025-11-23",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 23.11.2025.mp3",
@@ -2408,7 +2408,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-b80efa7e24",
       "file": "Mojin Time - La Carpa 22.11.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 22.11.2025",
       "date": "2025-11-22",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 22.11.2025.mp3",
@@ -2426,7 +2426,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-45a28284ae",
       "file": "Mojin Time - La Carpa 20.11.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 20.11.2025",
       "date": "2025-11-20",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 20.11.2025.mp3",
@@ -2444,7 +2444,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-77ed95b91c",
       "file": "Mojin Time - La Carpa 16.11.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 16.11.2025",
       "date": "2025-11-16",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 16.11.2025.mp3",
@@ -2462,7 +2462,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-27a9092174",
       "file": "Mojin Time - La Carpa 15.11.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 15.11.2025",
       "date": "2025-11-15",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 15.11.2025.mp3",
@@ -2480,7 +2480,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-de3b4ee3e8",
       "file": "Mojin Time - La Carpa 14.11.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 14.11.2025",
       "date": "2025-11-14",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 14.11.2025.mp3",
@@ -2498,7 +2498,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-6946fb43aa",
       "file": "Mojin Time - La Carpa 10.11.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 10.11.2025",
       "date": "2025-11-10",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 10.11.2025.mp3",
@@ -2516,7 +2516,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-e515675911",
       "file": "Mojin Time - La Carpa 08.11.2025 PART 1.mp3",
-      "title": "Parte 1",
+      "title": "Mojin Time - La Carpa 08.11.2025 PART 1",
       "date": "2025-11-08",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 08.11.2025 PART 1.mp3",
@@ -2534,7 +2534,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-3d74175ee1",
       "file": "Mojin Time - La Carpa 08.11.2025 PART 2.mp3",
-      "title": "Parte 2",
+      "title": "Mojin Time - La Carpa 08.11.2025 PART 2",
       "date": "2025-11-08",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 08.11.2025 PART 2.mp3",
@@ -2552,7 +2552,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-f18225439e",
       "file": "Mojin Time - La Carpa 08.11.2025 PART 3.mp3",
-      "title": "Parte 3",
+      "title": "Mojin Time - La Carpa 08.11.2025 PART 3",
       "date": "2025-11-08",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 08.11.2025 PART 3.mp3",
@@ -2570,7 +2570,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-6f2dc9968e",
       "file": "Mojin Time - La Carpa 06.11.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 06.11.2025",
       "date": "2025-11-06",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 06.11.2025.mp3",
@@ -2588,7 +2588,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-f5eaa3ada2",
       "file": "Mojin Time - La Carpa 01.11.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 01.11.2025",
       "date": "2025-11-01",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 01.11.2025.mp3",
@@ -2606,7 +2606,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-f1a5f759cd",
       "file": "Mojin Time - La Carpa 24.09.2025 ESPECIAL CUMPLE BEGO.mp3",
-      "title": "Especial cumpleaños Bego",
+      "title": "Mojin Time - La Carpa 24.09.2025 ESPECIAL CUMPLE BEGO",
       "date": "2025-09-24",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 24.09.2025 ESPECIAL CUMPLE BEGO.mp3",
@@ -2624,7 +2624,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-f2558001b2",
       "file": "Mojin Time - La Carpa 23.09.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 23.09.2025",
       "date": "2025-09-23",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 23.09.2025.mp3",
@@ -2642,7 +2642,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-92689fc102",
       "file": "Mojin Time - La Carpa 21.09.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 21.09.2025",
       "date": "2025-09-21",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 21.09.2025.mp3",
@@ -2660,7 +2660,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-78dc53c1d1",
       "file": "Mojin Time - La Carpa 19.09.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 19.09.2025",
       "date": "2025-09-19",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 19.09.2025.mp3",
@@ -2678,7 +2678,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-3374c6c4dc",
       "file": "Mojin Time - La Carpa 12.09.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 12.09.2025",
       "date": "2025-09-12",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 12.09.2025.mp3",
@@ -2696,7 +2696,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-35d6541430",
       "file": "Mojin Time - La Carpa 11.09.2025 ESPECIAL CUMPLEAÑOS MIO.mp3",
-      "title": "Especial cumpleaños mío",
+      "title": "Mojin Time - La Carpa 11.09.2025 ESPECIAL CUMPLEAÑOS MIO",
       "date": "2025-09-11",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 11.09.2025 ESPECIAL CUMPLEAÑOS MIO.mp3",
@@ -2714,7 +2714,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-c8a79d851d",
       "file": "Mojin Time - La Carpa 10.09.2025 ESPECIAL PJR HASTA SIEMPRE AMIGO.mp3",
-      "title": "Especial PJR · Hasta siempre, amigo",
+      "title": "Mojin Time - La Carpa 10.09.2025 ESPECIAL PJR HASTA SIEMPRE AMIGO",
       "date": "2025-09-10",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 10.09.2025 ESPECIAL PJR HASTA SIEMPRE AMIGO.mp3",
@@ -2732,7 +2732,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-173077d04f",
       "file": "Mojin Time - La Carpa 07.09.2025 ESPECIAL CUMPLEAÑOS JAVI.mp3",
-      "title": "Especial cumpleaños Javi",
+      "title": "Mojin Time - La Carpa 07.09.2025 ESPECIAL CUMPLEAÑOS JAVI",
       "date": "2025-09-07",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 07.09.2025 ESPECIAL CUMPLEAÑOS JAVI.mp3",
@@ -2750,7 +2750,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-2d0b5e7f92",
       "file": "Mojin Time - La Carpa 05.09.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 05.09.2025",
       "date": "2025-09-05",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 05.09.2025.mp3",
@@ -2768,7 +2768,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-414a972eec",
       "file": "Mojin Time - La Carpa 29.08.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 29.08.2025",
       "date": "2025-08-29",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 29.08.2025.mp3",
@@ -2786,7 +2786,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-8e4ae65ba7",
       "file": "Mojin Time - La Carpa 24.08.2025 ESPECIAL 10 HORAS.mp3",
-      "title": "Especial 10 horas",
+      "title": "Mojin Time - La Carpa 24.08.2025 ESPECIAL 10 HORAS",
       "date": "2025-08-24",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 24.08.2025 ESPECIAL 10 HORAS.mp3",
@@ -2804,7 +2804,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-a17c04f1df",
       "file": "Mojin Time - La Carpa 22.08.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 22.08.2025",
       "date": "2025-08-22",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 22.08.2025.mp3",
@@ -2822,7 +2822,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-f2b04b79cf",
       "file": "Mojin Time - La Carpa 21.08.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 21.08.2025",
       "date": "2025-08-21",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 21.08.2025.mp3",
@@ -2840,7 +2840,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-ec60e651c7",
       "file": "Mojin Time - La Carpa 16.08.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 16.08.2025",
       "date": "2025-08-16",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 16.08.2025.mp3",
@@ -2858,7 +2858,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-4299012fa7",
       "file": "Mojin Time - La Carpa 15.08.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 15.08.2025",
       "date": "2025-08-15",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 15.08.2025.mp3",
@@ -2876,7 +2876,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-9f4550b953",
       "file": "Mojin Time - La Carpa 14.08.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 14.08.2025",
       "date": "2025-08-14",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 14.08.2025.mp3",
@@ -2894,7 +2894,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-0a81cc99aa",
       "file": "Mojin Time - La Carpa 13.08.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 13.08.2025",
       "date": "2025-08-13",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 13.08.2025.mp3",
@@ -2912,7 +2912,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-ed63a646b6",
       "file": "Mojin Time - La Carpa 12.08.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 12.08.2025",
       "date": "2025-08-12",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 12.08.2025.mp3",
@@ -2930,7 +2930,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-bd768dda90",
       "file": "Mojin Time - La Carpa 09.08.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 09.08.2025",
       "date": "2025-08-09",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 09.08.2025.mp3",
@@ -2948,7 +2948,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-c4018c50a3",
       "file": "Mojin Time - La Carpa 07.08.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 07.08.2025",
       "date": "2025-08-07",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 07.08.2025.mp3",
@@ -2966,7 +2966,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-80e4b7130f",
       "file": "Mojin Time - La Carpa 05.08.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 05.08.2025",
       "date": "2025-08-05",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 05.08.2025.mp3",
@@ -2984,7 +2984,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-57edc44aec",
       "file": "Mojin Time - La Carpa 04.08.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 04.08.2025",
       "date": "2025-08-04",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 04.08.2025.mp3",
@@ -3002,7 +3002,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-4a62cced2b",
       "file": "Mojin Time - La Carpa 03.08.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 03.08.2025",
       "date": "2025-08-03",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 03.08.2025.mp3",
@@ -3020,7 +3020,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-94f620e3eb",
       "file": "Mojin Time - La Carpa 31.07.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 31.07.2025",
       "date": "2025-07-31",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 31.07.2025.mp3",
@@ -3038,7 +3038,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-2d75e571be",
       "file": "Mojin Time - La Carpa 26.07.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 26.07.2025",
       "date": "2025-07-26",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 26.07.2025.mp3",
@@ -3056,7 +3056,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-eb65a30704",
       "file": "Mojin Time - La Carpa 23.07.2025 PART 1.mp3",
-      "title": "Parte 1",
+      "title": "Mojin Time - La Carpa 23.07.2025 PART 1",
       "date": "2025-07-23",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 23.07.2025 PART 1.mp3",
@@ -3074,7 +3074,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-5e2486bc5b",
       "file": "Mojin Time - La Carpa 23.07.2025 PART 2.mp3",
-      "title": "Parte 2",
+      "title": "Mojin Time - La Carpa 23.07.2025 PART 2",
       "date": "2025-07-23",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 23.07.2025 PART 2.mp3",
@@ -3092,7 +3092,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-0004c38d39",
       "file": "Mojin Time - La Carpa 22.07.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 22.07.2025",
       "date": "2025-07-22",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 22.07.2025.mp3",
@@ -3110,7 +3110,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-d76a2f571f",
       "file": "Mojin Time - La Carpa 19.07.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 19.07.2025",
       "date": "2025-07-19",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 19.07.2025.mp3",
@@ -3128,7 +3128,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-603e078cab",
       "file": "Mojin Time - La Carpa 17.07.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 17.07.2025",
       "date": "2025-07-17",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 17.07.2025.mp3",
@@ -3146,7 +3146,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-c499cf2d02",
       "file": "Mojin Time - La Carpa 12.07.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 12.07.2025",
       "date": "2025-07-12",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 12.07.2025.mp3",
@@ -3164,7 +3164,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-7f3858579a",
       "file": "Mojin Time - La Carpa 11.07.2025.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 11.07.2025",
       "date": "2025-07-11",
       "year": 2025,
       "dateRaw": "Mojin Time - La Carpa 11.07.2025.mp3",
@@ -3182,7 +3182,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-ad0ec9da5b",
       "file": "Mojin Time - La Carpa 14.10.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 14.10.2024",
       "date": "2024-10-14",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 14.10.2024.mp3",
@@ -3200,7 +3200,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-8740e624c3",
       "file": "Mojin Time - La Carpa 05.10.2024 ESPECIAL LOKURA.mp3",
-      "title": "Especial Lokura",
+      "title": "Mojin Time - La Carpa 05.10.2024 ESPECIAL LOKURA",
       "date": "2024-10-05",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 05.10.2024 ESPECIAL LOKURA.mp3",
@@ -3218,7 +3218,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-98a07224d3",
       "file": "Mojin Time - La Carpa 29.09.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 29.09.2024",
       "date": "2024-09-29",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 29.09.2024.mp3",
@@ -3236,7 +3236,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-1aee874b74",
       "file": "Mojin Time - La Carpa 28.09.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 28.09.2024",
       "date": "2024-09-28",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 28.09.2024.mp3",
@@ -3254,7 +3254,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-6952ea2971",
       "file": "Mojin Time - La Carpa 27.09.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 27.09.2024",
       "date": "2024-09-27",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 27.09.2024.mp3",
@@ -3272,7 +3272,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-e562f910a1",
       "file": "Mojin Time - La Carpa 22.09.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 22.09.2024",
       "date": "2024-09-22",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 22.09.2024.mp3",
@@ -3290,7 +3290,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-dd7c2ffc91",
       "file": "Mojin Time - La Carpa 21.09.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 21.09.2024",
       "date": "2024-09-21",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 21.09.2024.mp3",
@@ -3308,7 +3308,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-7b093f8564",
       "file": "Mojin Time - La Carpa 11.09.2024 ESPECIAL CUMPLEAÑOS.mp3",
-      "title": "Especial cumpleaños",
+      "title": "Mojin Time - La Carpa 11.09.2024 ESPECIAL CUMPLEAÑOS",
       "date": "2024-09-11",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 11.09.2024 ESPECIAL CUMPLEAÑOS.mp3",
@@ -3326,7 +3326,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-637916a550",
       "file": "Mojin Time - La Carpa 07.09.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 07.09.2024",
       "date": "2024-09-07",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 07.09.2024.mp3",
@@ -3344,7 +3344,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-b3b13cf97d",
       "file": "Mojin Time - La Carpa 21.05.2024 - 8 HORAS LIVE.mp3",
-      "title": "8 horas live",
+      "title": "Mojin Time - La Carpa 21.05.2024 - 8 HORAS LIVE",
       "date": "2024-05-21",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 21.05.2024 - 8 HORAS LIVE.mp3",
@@ -3362,7 +3362,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-7d5e78d34d",
       "file": "Mojin Time - La Carpa 21.05.2024 - INTERTRONIC.mp3",
-      "title": "Intertronic",
+      "title": "Mojin Time - La Carpa 21.05.2024 - INTERTRONIC",
       "date": "2024-05-21",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 21.05.2024 - INTERTRONIC.mp3",
@@ -3380,7 +3380,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-2355117d0f",
       "file": "Mojin Time - La Carpa 21.05.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 21.05.2024",
       "date": "2024-05-21",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 21.05.2024.mp3",
@@ -3398,7 +3398,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-58f635eb41",
       "file": "Mojin Time - La Carpa 10.05.2024 PART 1.mp3",
-      "title": "Parte 1",
+      "title": "Mojin Time - La Carpa 10.05.2024 PART 1",
       "date": "2024-05-10",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 10.05.2024 PART 1.mp3",
@@ -3416,7 +3416,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-d7cc2d8b0a",
       "file": "Mojin Time - La Carpa 10.05.2024 PART 2.mp3",
-      "title": "Parte 2",
+      "title": "Mojin Time - La Carpa 10.05.2024 PART 2",
       "date": "2024-05-10",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 10.05.2024 PART 2.mp3",
@@ -3434,7 +3434,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-22d4de253e",
       "file": "Mojin Time - La Carpa 29.04.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 29.04.2024",
       "date": "2024-04-29",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 29.04.2024.mp3",
@@ -3452,7 +3452,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-7b6277b17b",
       "file": "Mojin Time - La Carpa 25.04.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 25.04.2024",
       "date": "2024-04-25",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 25.04.2024.mp3",
@@ -3470,7 +3470,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-83a0480679",
       "file": "Mojin Time - La Carpa 24.04.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 24.04.2024",
       "date": "2024-04-24",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 24.04.2024.mp3",
@@ -3488,7 +3488,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-8f1bc00ccf",
       "file": "Mojin Time - La Carpa 09.04.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 09.04.2024",
       "date": "2024-04-09",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 09.04.2024.mp3",
@@ -3506,7 +3506,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-06806b6496",
       "file": "Mojin Time - La Carpa 07.04.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 07.04.2024",
       "date": "2024-04-07",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 07.04.2024.mp3",
@@ -3524,7 +3524,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-03f301a0e8",
       "file": "Mojin Time - La Carpa 04.04.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 04.04.2024",
       "date": "2024-04-04",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 04.04.2024.mp3",
@@ -3542,7 +3542,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-4e59fcfd06",
       "file": "Mojin Time - La Carpa 25.03.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 25.03.2024",
       "date": "2024-03-25",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 25.03.2024.mp3",
@@ -3560,7 +3560,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-e4e44890af",
       "file": "Mojin Time - La Carpa 24.03.2024 PART 1.mp3",
-      "title": "Parte 1",
+      "title": "Mojin Time - La Carpa 24.03.2024 PART 1",
       "date": "2024-03-24",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 24.03.2024 PART 1.mp3",
@@ -3578,7 +3578,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-edadbe6200",
       "file": "Mojin Time - La Carpa 24.03.2024 PART 2.mp3",
-      "title": "Parte 2",
+      "title": "Mojin Time - La Carpa 24.03.2024 PART 2",
       "date": "2024-03-24",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 24.03.2024 PART 2.mp3",
@@ -3596,7 +3596,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-006206df02",
       "file": "Mojin Time - La Carpa 23.03.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 23.03.2024",
       "date": "2024-03-23",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 23.03.2024.mp3",
@@ -3614,7 +3614,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-c22798bf0a",
       "file": "Mojin Time - La Carpa 23.02.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 23.02.2024",
       "date": "2024-02-23",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 23.02.2024.mp3",
@@ -3632,7 +3632,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-e8c395b3ae",
       "file": "Mojin Time - La Carpa 20.02.2024 - RESURRECION PART 1.mp3",
-      "title": "Resurrección · Parte 1",
+      "title": "Mojin Time - La Carpa 20.02.2024 - RESURRECION PART 1",
       "date": "2024-02-20",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 20.02.2024 - RESURRECION PART 1.mp3",
@@ -3650,7 +3650,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-3d7e627b70",
       "file": "Mojin Time - La Carpa 20.02.2024 - RESURRECION PART 2.mp3",
-      "title": "Resurrección · Parte 2",
+      "title": "Mojin Time - La Carpa 20.02.2024 - RESURRECION PART 2",
       "date": "2024-02-20",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 20.02.2024 - RESURRECION PART 2.mp3",
@@ -3668,7 +3668,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-3e95cf3eb8",
       "file": "Mojin Time - La Carpa 14.02.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 14.02.2024",
       "date": "2024-02-14",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 14.02.2024.mp3",
@@ -3686,7 +3686,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-6ac4a66728",
       "file": "Mojin Time - La Carpa 10.02.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 10.02.2024",
       "date": "2024-02-10",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 10.02.2024.mp3",
@@ -3704,7 +3704,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-581b9aed75",
       "file": "Mojin Time - La Carpa 01.02.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 01.02.2024",
       "date": "2024-02-01",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 01.02.2024.mp3",
@@ -3722,7 +3722,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-f047f79aef",
       "file": "Mojin Time - La Carpa 28.01.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 28.01.2024",
       "date": "2024-01-28",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 28.01.2024.mp3",
@@ -3740,7 +3740,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-ff4234b8c9",
       "file": "Mojin Time - La Carpa 26.01.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 26.01.2024",
       "date": "2024-01-26",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 26.01.2024.mp3",
@@ -3758,7 +3758,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-fde1c3eb0e",
       "file": "Mojin Time - La Carpa 24.01.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 24.01.2024",
       "date": "2024-01-24",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 24.01.2024.mp3",
@@ -3776,7 +3776,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-eebad049d0",
       "file": "Mojin Time - La Carpa 21.01.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 21.01.2024",
       "date": "2024-01-21",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 21.01.2024.mp3",
@@ -3794,7 +3794,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-e02f6d56da",
       "file": "Mojin Time - La Carpa 20.01.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 20.01.2024",
       "date": "2024-01-20",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 20.01.2024.mp3",
@@ -3812,7 +3812,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-60c1f1edea",
       "file": "Mojin Time - La Carpa 19.01.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 19.01.2024",
       "date": "2024-01-19",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 19.01.2024.mp3",
@@ -3830,7 +3830,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-1c8d531ee2",
       "file": "Mojin Time - La Carpa 12.01.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 12.01.2024",
       "date": "2024-01-12",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 12.01.2024.mp3",
@@ -3848,7 +3848,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-818e760096",
       "file": "Mojin Time - La Carpa 11.01.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 11.01.2024",
       "date": "2024-01-11",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 11.01.2024.mp3",
@@ -3866,7 +3866,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-aa85777b08",
       "file": "Mojin Time - La Carpa 10.01.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 10.01.2024",
       "date": "2024-01-10",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 10.01.2024.mp3",
@@ -3884,7 +3884,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-551e4a5483",
       "file": "Mojin Time - La Carpa 08.01.2024 PART 1.mp3",
-      "title": "Parte 1",
+      "title": "Mojin Time - La Carpa 08.01.2024 PART 1",
       "date": "2024-01-08",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 08.01.2024 PART 1.mp3",
@@ -3902,7 +3902,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-732f49d6a7",
       "file": "Mojin Time - La Carpa 08.01.2024 PART 2.mp3",
-      "title": "Parte 2",
+      "title": "Mojin Time - La Carpa 08.01.2024 PART 2",
       "date": "2024-01-08",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 08.01.2024 PART 2.mp3",
@@ -3920,7 +3920,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-4f0c7966e1",
       "file": "Mojin Time - La Carpa 07.01.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 07.01.2024",
       "date": "2024-01-07",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 07.01.2024.mp3",
@@ -3938,7 +3938,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-b7f8e28be8",
       "file": "Mojin Time - La Carpa 05.01.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 05.01.2024",
       "date": "2024-01-05",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 05.01.2024.mp3",
@@ -3956,7 +3956,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-3b2502dd44",
       "file": "Mojin Time - La Carpa 04.01.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 04.01.2024",
       "date": "2024-01-04",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 04.01.2024.mp3",
@@ -3974,7 +3974,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-751dcec1b7",
       "file": "Mojin Time - La Carpa 03.01.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 03.01.2024",
       "date": "2024-01-03",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 03.01.2024.mp3",
@@ -3992,7 +3992,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-22f5a7cb30",
       "file": "Mojin Time - La Carpa 02.01.2024.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 02.01.2024",
       "date": "2024-01-02",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 02.01.2024.mp3",
@@ -4010,7 +4010,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-e2490fe679",
       "file": "Mojin Time - La Carpa 02.01.2024 - VIERNES TARDE.mp3",
-      "title": "Viernes tarde",
+      "title": "Mojin Time - La Carpa 02.01.2024 - VIERNES TARDE",
       "date": "2024-01-02",
       "year": 2024,
       "dateRaw": "Mojin Time - La Carpa 02.01.2024 - VIERNES TARDE.mp3",
@@ -4028,7 +4028,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-9cb2550bfe",
       "file": "Mojin Time - La Carpa 26.12.2023.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 26.12.2023",
       "date": "2023-12-26",
       "year": 2023,
       "dateRaw": "Mojin Time - La Carpa 26.12.2023.mp3",
@@ -4046,7 +4046,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-9e4bc0d08e",
       "file": "Mojin Time - La Carpa 07.12.2023 - PRINCESO EDIT.mp3",
-      "title": "Princeso edit",
+      "title": "Mojin Time - La Carpa 07.12.2023 - PRINCESO EDIT",
       "date": "2023-12-07",
       "year": 2023,
       "dateRaw": "Mojin Time - La Carpa 07.12.2023 - PRINCESO EDIT.mp3",
@@ -4064,7 +4064,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-2b6b46d1a8",
       "file": "Mojin Time - La Carpa 29.11.2023 ESPECIAL MI CUMPLEAÑOS.mp3",
-      "title": "Especial Mi Cumpleaños",
+      "title": "Mojin Time - La Carpa 29.11.2023 ESPECIAL MI CUMPLEAÑOS",
       "date": "2023-11-29",
       "year": 2023,
       "dateRaw": "Mojin Time - La Carpa 29.11.2023 ESPECIAL MI CUMPLEAÑOS.mp3",
@@ -4082,7 +4082,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-5abf493135",
       "file": "Mojin Time - La Carpa 29.11.2023 - (SORPRESA).mp3",
-      "title": "(sorpresa)",
+      "title": "Mojin Time - La Carpa 29.11.2023 - (SORPRESA)",
       "date": "2023-11-29",
       "year": 2023,
       "dateRaw": "Mojin Time - La Carpa 29.11.2023 - (SORPRESA).mp3",
@@ -4100,7 +4100,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-dd8220309b",
       "file": "Mojin Time - La Carpa 29.11.2023.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 29.11.2023",
       "date": "2023-11-29",
       "year": 2023,
       "dateRaw": "Mojin Time - La Carpa 29.11.2023.mp3",
@@ -4118,7 +4118,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-bff93d8349",
       "file": "Mojin Time - La Carpa 16.11.2023 - NOISE TYRANTS HARDCORE THUNDER TRAIN.mp3",
-      "title": "Noise Tyrants · Hardcore Thunder Train",
+      "title": "Mojin Time - La Carpa 16.11.2023 - NOISE TYRANTS HARDCORE THUNDER TRAIN",
       "date": "2023-11-16",
       "year": 2023,
       "dateRaw": "Mojin Time - La Carpa 16.11.2023 - NOISE TYRANTS HARDCORE THUNDER TRAIN.mp3",
@@ -4136,7 +4136,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-b9e9958508",
       "file": "Mojin Time - La Carpa 16.11.2023 - RAID MASTER VOL 2.mp3",
-      "title": "Raid Master Vol. 2",
+      "title": "Mojin Time - La Carpa 16.11.2023 - RAID MASTER VOL 2",
       "date": "2023-11-16",
       "year": 2023,
       "dateRaw": "Mojin Time - La Carpa 16.11.2023 - RAID MASTER VOL 2.mp3",
@@ -4154,7 +4154,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-7275a5cc3e",
       "file": "Mojin Time - La Carpa 16.11.2023.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 16.11.2023",
       "date": "2023-11-16",
       "year": 2023,
       "dateRaw": "Mojin Time - La Carpa 16.11.2023.mp3",
@@ -4172,7 +4172,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-d12b52df7b",
       "file": "Mojin Time - La Carpa 16.11.2023 - VOL 89 CUMPLEAÑOS GERSIO Y REGALOS SUB 40.mp3",
-      "title": "Vol. 89 · Cumpleaños Gersio y regalos sub 40",
+      "title": "Mojin Time - La Carpa 16.11.2023 - VOL 89 CUMPLEAÑOS GERSIO Y REGALOS SUB 40",
       "date": "2023-11-16",
       "year": 2023,
       "dateRaw": "Mojin Time - La Carpa 16.11.2023 - VOL 89 CUMPLEAÑOS GERSIO Y REGALOS SUB 40.mp3",
@@ -4190,7 +4190,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-10c37dd22c",
       "file": "Mojin Time - La Carpa 16.11.2023 - ALL RAID LONG 2.0 PART 1.mp3",
-      "title": "All Raid Long 2.0 · Parte 1",
+      "title": "Mojin Time - La Carpa 16.11.2023 - ALL RAID LONG 2.0 PART 1",
       "date": "2023-11-16",
       "year": 2023,
       "dateRaw": "Mojin Time - La Carpa 16.11.2023 - ALL RAID LONG 2.0 PART 1.mp3",
@@ -4208,7 +4208,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-6d8e9a6274",
       "file": "Mojin Time - La Carpa 16.11.2023 - ALL RAID LONG 2.0 PART 2.mp3",
-      "title": "All Raid Long 2.0 · Parte 2",
+      "title": "Mojin Time - La Carpa 16.11.2023 - ALL RAID LONG 2.0 PART 2",
       "date": "2023-11-16",
       "year": 2023,
       "dateRaw": "Mojin Time - La Carpa 16.11.2023 - ALL RAID LONG 2.0 PART 2.mp3",
@@ -4226,7 +4226,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-2d2f59a787",
       "file": "Mojin Time - La Carpa 16.11.2023 - ALL RAID LONG 2.0 PART 3.mp3",
-      "title": "All Raid Long 2.0 · Parte 3",
+      "title": "Mojin Time - La Carpa 16.11.2023 - ALL RAID LONG 2.0 PART 3",
       "date": "2023-11-16",
       "year": 2023,
       "dateRaw": "Mojin Time - La Carpa 16.11.2023 - ALL RAID LONG 2.0 PART 3.mp3",
@@ -4244,7 +4244,7 @@ window.MOJIN_DATA = {
     {
       "id": "s-36d026e586",
       "file": "Mojin Time - La Carpa 04.01.2023.mp3",
-      "title": "Sesión completa",
+      "title": "Mojin Time - La Carpa 04.01.2023",
       "date": "2023-01-04",
       "year": 2023,
       "dateRaw": "Mojin Time - La Carpa 04.01.2023.mp3",
@@ -4268,7 +4268,7 @@ window.MOJIN_DATA = {
       "date": "2026-12-06",
       "duration": 0,
       "minutes": 0,
-      "views": 12,
+      "views": 15,
       "thumb": "assets/img/yt/iHj0N7tQ4gE.webp",
       "url": "https://www.youtube.com/watch?v=iHj0N7tQ4gE"
     },
