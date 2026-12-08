@@ -1,6 +1,6 @@
 window.MOJIN_DATA = {
   "meta": {
-    "generatedAt": "2026-12-07T11:49:01.963Z",
+    "generatedAt": "2026-12-08T02:21:56.000Z",
     "source": "Internet Archive · YouTube · Twitch"
   },
   "site": {
@@ -18,11 +18,11 @@ window.MOJIN_DATA = {
     "linktree": "https://mojin2019.github.io/mojintime/"
   },
   "stats": {
-    "sessions": 230,
-    "hours": 830,
-    "durationSeconds": 2990058.51,
-    "sizeGB": 111.53,
-    "sizeBytes": 119749320011,
+    "sessions": 231,
+    "hours": 835,
+    "durationSeconds": 3006017.6,
+    "sizeGB": 112.12,
+    "sizeBytes": 120388363637,
     "twitchFollowers": 1877,
     "youtubeSubs": 95,
     "years": [
@@ -35,16 +35,16 @@ window.MOJIN_DATA = {
       "2023": 13,
       "2024": 47,
       "2025": 59,
-      "2026": 111
+      "2026": 112
     },
     "firstDate": "2023-01-04",
-    "latestDate": "2026-12-05",
-    "lastBroadcast": "2026-12-06T01:58:30.843086Z",
+    "latestDate": "2026-12-07",
+    "lastBroadcast": "2026-12-08T01:22:41.698848Z",
     "lastBroadcastTitle": "🔥 LA CARPA 🎪 Live DJ Set | HARD MUSIC & VISUALS 🎛️🎧"
   },
   "featured": [
     {
-      "id": "s-28e38d7bc6",
+      "id": "s-297db0dea6",
       "tag": "La última",
       "local": "assets/img/covers/cover-latest.png"
     },
@@ -119,6 +119,24 @@ window.MOJIN_DATA = {
     }
   ],
   "sessions": [
+    {
+      "id": "s-297db0dea6",
+      "file": "Mojin Time - La Carpa  07-12-2026.mp3",
+      "title": "Mojin Time - La Carpa 07-12-2026",
+      "date": "2026-12-07",
+      "year": 2026,
+      "dateRaw": "Mojin Time - La Carpa  07-12-2026.mp3",
+      "duration": 15959.09,
+      "durationLabel": "4 h 25 min",
+      "size": 639043626,
+      "part": 0,
+      "special": false,
+      "label": "Sesión completa",
+      "audio": "https://archive.org/download/mojin-time-la-carpa/Mojin%20Time%20-%20La%20Carpa%20%2007-12-2026.mp3",
+      "download": "https://archive.org/download/mojin-time-la-carpa/Mojin%20Time%20-%20La%20Carpa%20%2007-12-2026.mp3?download=1",
+      "cover": "https://archive.org/download/mojin-time-la-carpa/Mojin%20Time%20-%20La%20Carpa%20%2007-12-2026.png",
+      "spectrogram": "https://archive.org/download/mojin-time-la-carpa/Mojin%20Time%20-%20La%20Carpa%20%2007-12-2026_spectrogram.png"
+    },
     {
       "id": "s-28e38d7bc6",
       "file": "Mojin Time - La Carpa  05-12-2026.mp3",
