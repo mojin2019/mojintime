@@ -1,6 +1,6 @@
 window.MOJIN_DATA = {
   "meta": {
-    "generatedAt": "2026-12-10T04:21:22.885Z",
+    "generatedAt": "2026-12-10T19:58:21.020Z",
     "source": "Internet Archive · YouTube · Twitch"
   },
   "site": {
@@ -4286,7 +4286,7 @@ window.MOJIN_DATA = {
       "date": "2026-12-08",
       "duration": 0,
       "minutes": 0,
-      "views": 10,
+      "views": 12,
       "thumb": "assets/img/yt/s4cuBzlaiS0.webp",
       "url": "https://www.youtube.com/watch?v=s4cuBzlaiS0"
     },
@@ -4297,7 +4297,7 @@ window.MOJIN_DATA = {
       "date": "2026-12-06",
       "duration": 0,
       "minutes": 0,
-      "views": 33,
+      "views": 34,
       "thumb": "assets/img/yt/iHj0N7tQ4gE.webp",
       "url": "https://www.youtube.com/watch?v=iHj0N7tQ4gE"
     },
