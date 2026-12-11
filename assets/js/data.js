@@ -1,6 +1,6 @@
 window.MOJIN_DATA = {
   "meta": {
-    "generatedAt": "2026-12-10T19:58:21.020Z",
+    "generatedAt": "2026-12-11T10:27:21.476Z",
     "source": "Internet Archive · YouTube · Twitch"
   },
   "site": {
@@ -39,7 +39,7 @@ window.MOJIN_DATA = {
     },
     "firstDate": "2023-01-04",
     "latestDate": "2026-12-07",
-    "lastBroadcast": "2026-12-08T01:22:41.698848Z",
+    "lastBroadcast": "2026-12-10T23:24:58.188327Z",
     "lastBroadcastTitle": "🔥 LA CARPA 🎪 Live DJ Set | HARD MUSIC & VISUALS 🎛️🎧"
   },
   "featured": [
@@ -4286,7 +4286,7 @@ window.MOJIN_DATA = {
       "date": "2026-12-08",
       "duration": 0,
       "minutes": 0,
-      "views": 12,
+      "views": 25,
       "thumb": "assets/img/yt/s4cuBzlaiS0.webp",
       "url": "https://www.youtube.com/watch?v=s4cuBzlaiS0"
     },
@@ -4297,7 +4297,7 @@ window.MOJIN_DATA = {
       "date": "2026-12-06",
       "duration": 0,
       "minutes": 0,
-      "views": 34,
+      "views": 36,
       "thumb": "assets/img/yt/iHj0N7tQ4gE.webp",
       "url": "https://www.youtube.com/watch?v=iHj0N7tQ4gE"
     },
