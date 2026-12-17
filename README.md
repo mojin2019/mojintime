@@ -36,6 +36,8 @@ mojintime web/
   `scripts/`, `tests/`, `AGENTS.md`, `dist/` y `.gitignore` quedan fuera mediante `.git/info/exclude`.
 - Para publicar cambios locales: `.\scripts\publish.ps1 -Message "descripcion"` (o `publish.bat`).
   Si tocas CSS o JS, sube antes el `?v=` de `index.html`.
+- El repositorio es público porque GitHub Pages en el plan gratuito solo funciona en repos públicos
+  (con GitHub Pro se podría tener el repo privado y la web pública). Solo contiene la web publicada.
 
 ## Uso
 
