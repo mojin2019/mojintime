@@ -1,6 +1,6 @@
 window.MOJIN_DATA = {
   "meta": {
-    "generatedAt": "2026-12-17T00:23:11.258Z",
+    "generatedAt": "2026-12-18T14:11:14.799Z",
     "source": "Internet Archive · YouTube · Twitch"
   },
   "site": {
@@ -23,8 +23,8 @@ window.MOJIN_DATA = {
     "durationSeconds": 3006017.6,
     "sizeGB": 112.12,
     "sizeBytes": 120388363637,
-    "twitchFollowers": 1875,
-    "youtubeSubs": 95,
+    "twitchFollowers": 1878,
+    "youtubeSubs": 94,
     "years": [
       "2023",
       "2024",
@@ -39,7 +39,7 @@ window.MOJIN_DATA = {
     },
     "firstDate": "2023-01-04",
     "latestDate": "2026-12-07",
-    "lastBroadcast": "2026-12-13T01:02:32.227985Z",
+    "lastBroadcast": "2026-12-17T23:36:42.265657Z",
     "lastBroadcastTitle": "🔥 LA CARPA 🎪 Live DJ Set | HARD MUSIC & VISUALS 🎛️🎧"
   },
   "featured": [
@@ -1117,7 +1117,7 @@ window.MOJIN_DATA = {
       "year": 2026,
       "dateRaw": "Mojin Time - La Carpa 23.07.2026 PART 1.mp3",
       "duration": 8639.78,
-      "durationLabel": "2 h 24 min",
+      "durationLabel": "2 h 23 min",
       "size": 346230211,
       "part": 1,
       "special": false,
@@ -4280,13 +4280,24 @@ window.MOJIN_DATA = {
   ],
   "videos": [
     {
+      "id": "nQWiXr1KYCU",
+      "title": "Mojin Time   La Carpa  17 12 2026",
+      "published": "2026-12-18T14:05:18+00:00",
+      "date": "2026-12-18",
+      "duration": 7393,
+      "minutes": 123,
+      "views": 1,
+      "thumb": "assets/img/yt/nQWiXr1KYCU.webp",
+      "url": "https://www.youtube.com/watch?v=nQWiXr1KYCU"
+    },
+    {
       "id": "s4cuBzlaiS0",
       "title": "Mojin Time   La Carpa  07 12 2026",
       "published": "2026-12-08T21:30:24+00:00",
       "date": "2026-12-08",
-      "duration": 0,
-      "minutes": 0,
-      "views": 68,
+      "duration": 15959,
+      "minutes": 266,
+      "views": 72,
       "thumb": "assets/img/yt/s4cuBzlaiS0.webp",
       "url": "https://www.youtube.com/watch?v=s4cuBzlaiS0"
     },
@@ -4295,9 +4306,9 @@ window.MOJIN_DATA = {
       "title": "Mojin Time   La Carpa  05 12 2026",
       "published": "2026-12-06T05:39:24+00:00",
       "date": "2026-12-06",
-      "duration": 0,
-      "minutes": 0,
-      "views": 56,
+      "duration": 18256,
+      "minutes": 304,
+      "views": 57,
       "thumb": "assets/img/yt/iHj0N7tQ4gE.webp",
       "url": "https://www.youtube.com/watch?v=iHj0N7tQ4gE"
     },
@@ -4432,17 +4443,6 @@ window.MOJIN_DATA = {
       "views": 28,
       "thumb": "assets/img/yt/gIiCQ_CxjSY.webp",
       "url": "https://www.youtube.com/watch?v=gIiCQ_CxjSY"
-    },
-    {
-      "id": "vW1pB2pKims",
-      "title": "MojinTime   2026 09 17",
-      "published": "2026-09-18T07:36:43+00:00",
-      "date": "2026-09-18",
-      "duration": 11952,
-      "minutes": 199,
-      "views": 34,
-      "thumb": "assets/img/yt/vW1pB2pKims.webp",
-      "url": "https://www.youtube.com/watch?v=vW1pB2pKims"
     }
   ],
   "quote": "Aquí la música se siente, no solo se escucha."
