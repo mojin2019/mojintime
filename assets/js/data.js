@@ -1,6 +1,6 @@
 window.MOJIN_DATA = {
   "meta": {
-    "generatedAt": "2026-12-19T09:54:46.681Z",
+    "generatedAt": "2026-12-19T15:24:34.001Z",
     "source": "Internet Archive · YouTube · Twitch"
   },
   "site": {
@@ -4286,7 +4286,7 @@ window.MOJIN_DATA = {
       "date": "2026-12-18",
       "duration": 7393,
       "minutes": 123,
-      "views": 17,
+      "views": 18,
       "thumb": "assets/img/yt/nQWiXr1KYCU.webp",
       "url": "https://www.youtube.com/watch?v=nQWiXr1KYCU"
     },
