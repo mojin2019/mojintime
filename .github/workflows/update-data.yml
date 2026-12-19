@@ -1,0 +1,123 @@
+name: Actualizar datos de Mojin Time
+
+# GitHub ejecuta esta tarea cada hora y tambien se puede lanzar a mano desde
+# la pestana Actions ("Run workflow"). Recolecta Internet Archive, YouTube
+# (videos y visualizaciones) y Twitch, regenera assets/js/data.js, valida los
+# datos y publica el commit en main para que GitHub Pages se actualice solo.
+
+on:
+  schedule:
+    # Cada hora en el minuto 5 (GitHub suele retrasar los trabajos programados
+    # en punto por la carga de esa franja).
+    - cron: '5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mojintime-actualizacion-horaria
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      TZ: Europe/Madrid
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v5
+
+      - name: Preparar Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+
+      - name: Asegurar ffmpeg (miniaturas de YouTube)
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg
+          fi
+          ffmpeg -version | head -n 1
+
+      - name: Recolectar datos (Internet Archive, YouTube y Twitch)
+        run: node scripts/collect.mjs --result "$RUNNER_TEMP/result.json"
+
+      - name: Validar datos generados
+        run: |
+          node --check assets/js/data.js
+          node tests/validate-data.mjs
+
+      - name: Preparar resumen del cambio
+        id: summary
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const r = JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP + "/result.json", "utf8"));
+            const out = [];
+            out.push("changed=" + (r.changed ? "true" : "false"));
+            out.push("files=" + (r.changedFiles || []).join(" "));
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, out.join("\n") + "\n");
+            console.log("cambiado=" + r.changed + " archivos=" + (r.changedFiles || []).join(", "));
+          '
+
+      - name: Confirmar y publicar en main
+        if: steps.summary.outputs.changed == 'true'
+        env:
+          FILES: ${{ steps.summary.outputs.files }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          read -r -a changed <<< "$FILES"
+          git add -- "${changed[@]}"
+          if git diff --cached --quiet; then
+            echo "El recolector no ha dejado cambios reales que confirmar."
+            exit 0
+          fi
+
+          MSG=$(node -e '
+            const fs = require("node:fs");
+            const r = JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP + "/result.json", "utf8"));
+            const s = r.summary || {};
+            const parts = [];
+            const ns = (s.newSessions || []).length;
+            const nv = (s.newVideos || []).length;
+            if (ns > 0) parts.push(ns + " sesion(es) nueva(s)");
+            if (nv > 0) parts.push(nv + " video(s) nuevo(s)");
+            const d = new Date();
+            const pad = (n) => String(n).padStart(2, "0");
+            const when = d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()) + " " + pad(d.getHours()) + ":" + pad(d.getMinutes());
+            console.log(parts.length ? "Datos: " + parts.join(", ") + " (" + when + ")" : "Actualizar datos de Mojin Time (" + when + ")");
+          ')
+          git commit -m "$MSG"
+          echo "Commit creado: $MSG"
+
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              echo "Publicado en GitHub. GitHub Pages se actualizara en un par de minutos."
+              exit 0
+            fi
+            echo "Push rechazado; reintegrando origin/main (intento $attempt)..."
+            git pull --rebase origin main
+            sleep $((attempt * 5))
+          done
+          echo "No se pudo subir a GitHub tras varios intentos." >&2
+          exit 1
+
+      - name: Resumen final
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/result.json" ]; then
+            node -e '
+              const fs = require("node:fs");
+              const r = JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP + "/result.json", "utf8"));
+              const s = r.summary || {};
+              console.log("Sesiones: " + s.sessions + " | Videos: " + s.videos);
+              console.log("Suscriptores YouTube: " + (s.stats || {}).youtubeSubs + " | Seguidores Twitch: " + (s.stats || {}).twitchFollowers);
+              for (const w of r.warnings || []) console.log("Aviso: " + w);
+            '
+          fi
