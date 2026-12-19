@@ -28,6 +28,10 @@ jobs:
     steps:
       - name: Descargar el repositorio
         uses: actions/checkout@v5
+        with:
+          # Historial completo para que "git pull --rebase" funcione si otro
+          # commit llega a main mientras la Action esta recolectando.
+          fetch-depth: 0
 
       - name: Preparar Node.js
         uses: actions/setup-node@v5
